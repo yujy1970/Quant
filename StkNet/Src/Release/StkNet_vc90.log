@@ -1,0 +1,178 @@
+﻿D:\Program Files (x86)\Microsoft Visual Studio\2019\Community\MSBuild\Microsoft\VC\v160\Microsoft.CppBuild.targets(438,5): warning MSB8004: Output Directory does not end with a trailing slash.  This build instance will add the slash as it is required to allow proper evaluation of the Output Directory.
+  StdAfx.cpp
+  Automatically linking with StkLib30.dll
+D:\Quant_2019_Cur\StkLib\Include\SpColl.h(18,1): warning C4005:  “SIZE_T_MAX”: 宏重定义
+D:\Windows Kits\10\Include\10.0.17763.0\shared\intsafe.h(226): message :  参见“SIZE_T_MAX”的前一个定义
+  AfxCore.cpp
+  base64.cpp
+  EditSrvDlg.cpp
+  HttpClt.cpp
+  InfoZip.cpp
+  Markup.cpp
+  Base64Helper.cpp
+  NetDB.cpp
+  ProxySetDlg.cpp
+  ProxySocket.cpp
+  QSProfile.cpp
+  Secret.cpp
+D:\Quant_2019_Cur\StkNet\Src\ProxySocket.cpp(226,1): warning C4477:  “sprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 4 拥有了类型“CString”
+D:\Quant_2019_Cur\StkNet\Src\Secret.cpp(1855,9): warning C4477:  “printf”: 格式字符串“%d”需要类型“int”的参数，但可变参数 1 拥有了类型“__int64”
+D:\Quant_2019_Cur\StkNet\Src\Secret.cpp(1855,9): message :  请考虑在格式字符串中使用“%lld”
+  SelectEngineDlg.cpp
+  SMailer.cpp
+  SpTime.cpp
+  StartupDlg.cpp
+  STKDRV.cpp
+D:\Quant_2019_Cur\StkNet\Src\Secret.cpp(1855,9): message :  请考虑在格式字符串中使用“%I64d”
+D:\Quant_2019_Cur\StkNet\Src\STKDRV.cpp(636,31): warning C4018:  “<”: 有符号/无符号不匹配
+D:\Quant_2019_Cur\StkNet\Src\STKDRV.cpp(657,15): warning C4244:  “初始化”: 从“double”转换到“float”，可能丢失数据
+D:\Quant_2019_Cur\StkNet\Src\STKDRV.cpp(661,15): warning C4244:  “初始化”: 从“double”转换到“float”，可能丢失数据
+D:\Quant_2019_Cur\StkNet\Src\STKDRV.cpp(665,14): warning C4244:  “初始化”: 从“double”转换到“float”，可能丢失数据
+D:\Quant_2019_Cur\StkNet\Src\STKDRV.cpp(669,16): warning C4244:  “初始化”: 从“double”转换到“float”，可能丢失数据
+D:\Quant_2019_Cur\StkNet\Src\STKDRV.cpp(673,17): warning C4244:  “初始化”: 从“double”转换到“float”，可能丢失数据
+D:\Quant_2019_Cur\StkNet\Src\STKDRV.cpp(571,8): warning C4101:  “buf1”: 未引用的局部变量
+D:\Quant_2019_Cur\StkNet\Src\STKDRV.cpp(536,10): warning C4101:  “getlen”: 未引用的局部变量
+D:\Quant_2019_Cur\StkNet\Src\STKDRV.cpp(638,32): warning C4101:  “minute”: 未引用的局部变量
+D:\Quant_2019_Cur\StkNet\Src\STKDRV.cpp(638,26): warning C4101:  “hour”: 未引用的局部变量
+D:\Quant_2019_Cur\StkNet\Src\STKDRV.cpp(638,40): warning C4101:  “second”: 未引用的局部变量
+D:\Quant_2019_Cur\StkNet\Src\STKDRV.cpp(909,31): warning C4018:  “<”: 有符号/无符号不匹配
+D:\Quant_2019_Cur\StkNet\Src\STKDRV.cpp(930,15): warning C4244:  “初始化”: 从“double”转换到“float”，可能丢失数据
+D:\Quant_2019_Cur\StkNet\Src\STKDRV.cpp(934,15): warning C4244:  “初始化”: 从“double”转换到“float”，可能丢失数据
+D:\Quant_2019_Cur\StkNet\Src\STKDRV.cpp(938,14): warning C4244:  “初始化”: 从“double”转换到“float”，可能丢失数据
+D:\Quant_2019_Cur\StkNet\Src\STKDRV.cpp(942,16): warning C4244:  “初始化”: 从“double”转换到“float”，可能丢失数据
+D:\Quant_2019_Cur\StkNet\Src\STKDRV.cpp(946,17): warning C4244:  “初始化”: 从“double”转换到“float”，可能丢失数据
+D:\Quant_2019_Cur\StkNet\Src\STKDRV.cpp(781,10): warning C4101:  “getlen”: 未引用的局部变量
+D:\Quant_2019_Cur\StkNet\Src\STKDRV.cpp(808,12): warning C4101:  “pos2”: 未引用的局部变量
+D:\Quant_2019_Cur\StkNet\Src\STKDRV.cpp(774,10): warning C4101:  “fp”: 未引用的局部变量
+D:\Quant_2019_Cur\StkNet\Src\STKDRV.cpp(808,7): warning C4101:  “pos1”: 未引用的局部变量
+D:\Quant_2019_Cur\StkNet\Src\STKDRV.cpp(911,32): warning C4101:  “minute”: 未引用的局部变量
+D:\Quant_2019_Cur\StkNet\Src\STKDRV.cpp(911,26): warning C4101:  “hour”: 未引用的局部变量
+D:\Quant_2019_Cur\StkNet\Src\STKDRV.cpp(911,40): warning C4101:  “second”: 未引用的局部变量
+D:\Quant_2019_Cur\StkNet\Src\STKDRV.cpp(1179,31): warning C4018:  “<”: 有符号/无符号不匹配
+D:\Quant_2019_Cur\StkNet\Src\STKDRV.cpp(1200,15): warning C4244:  “初始化”: 从“double”转换到“float”，可能丢失数据
+D:\Quant_2019_Cur\StkNet\Src\STKDRV.cpp(1204,15): warning C4244:  “初始化”: 从“double”转换到“float”，可能丢失数据
+D:\Quant_2019_Cur\StkNet\Src\STKDRV.cpp(1208,14): warning C4244:  “初始化”: 从“double”转换到“float”，可能丢失数据
+D:\Quant_2019_Cur\StkNet\Src\STKDRV.cpp(1212,16): warning C4244:  “初始化”: 从“double”转换到“float”，可能丢失数据
+D:\Quant_2019_Cur\StkNet\Src\STKDRV.cpp(1216,17): warning C4244:  “初始化”: 从“double”转换到“float”，可能丢失数据
+D:\Quant_2019_Cur\StkNet\Src\STKDRV.cpp(1115,8): warning C4101:  “buf1”: 未引用的局部变量
+D:\Quant_2019_Cur\StkNet\Src\STKDRV.cpp(1080,10): warning C4101:  “getlen”: 未引用的局部变量
+D:\Quant_2019_Cur\StkNet\Src\STKDRV.cpp(1073,10): warning C4101:  “fp”: 未引用的局部变量
+D:\Quant_2019_Cur\StkNet\Src\STKDRV.cpp(1225,9): warning C4101:  “m_fVolume”: 未引用的局部变量
+D:\Quant_2019_Cur\StkNet\Src\STKDRV.cpp(1224,9): warning C4101:  “m_fPrice”: 未引用的局部变量
+D:\Quant_2019_Cur\StkNet\Src\STKDRV.cpp(1226,9): warning C4101:  “m_fAmount”: 未引用的局部变量
+D:\Quant_2019_Cur\StkNet\Src\STKDRV.cpp(1473,31): warning C4018:  “<”: 有符号/无符号不匹配
+D:\Quant_2019_Cur\StkNet\Src\STKDRV.cpp(1501,17): warning C4244:  “=”: 从“double”转换到“long”，可能丢失数据
+D:\Quant_2019_Cur\StkNet\Src\STKDRV.cpp(1516,15): warning C4244:  “初始化”: 从“double”转换到“float”，可能丢失数据
+D:\Quant_2019_Cur\StkNet\Src\STKDRV.cpp(1520,15): warning C4244:  “初始化”: 从“double”转换到“float”，可能丢失数据
+D:\Quant_2019_Cur\StkNet\Src\STKDRV.cpp(1524,14): warning C4244:  “初始化”: 从“double”转换到“float”，可能丢失数据
+D:\Quant_2019_Cur\StkNet\Src\STKDRV.cpp(1528,16): warning C4244:  “初始化”: 从“double”转换到“float”，可能丢失数据
+D:\Quant_2019_Cur\StkNet\Src\STKDRV.cpp(1532,17): warning C4244:  “初始化”: 从“double”转换到“float”，可能丢失数据
+D:\Quant_2019_Cur\StkNet\Src\STKDRV.cpp(1402,8): warning C4101:  “buf1”: 未引用的局部变量
+D:\Quant_2019_Cur\StkNet\Src\STKDRV.cpp(1367,10): warning C4101:  “getlen”: 未引用的局部变量
+D:\Quant_2019_Cur\StkNet\Src\STKDRV.cpp(1396,10): warning C4101:  “p”: 未引用的局部变量
+D:\Quant_2019_Cur\StkNet\Src\STKDRV.cpp(1360,10): warning C4101:  “fp”: 未引用的局部变量
+D:\Quant_2019_Cur\StkNet\Src\STKDRV.cpp(1541,9): warning C4101:  “m_fVolume”: 未引用的局部变量
+D:\Quant_2019_Cur\StkNet\Src\STKDRV.cpp(1540,9): warning C4101:  “m_fPrice”: 未引用的局部变量
+D:\Quant_2019_Cur\StkNet\Src\STKDRV.cpp(1542,9): warning C4101:  “m_fAmount”: 未引用的局部变量
+D:\Quant_2019_Cur\StkNet\Src\STKDRV.cpp(1743,24): warning C4244:  “=”: 从“double”转换到“float”，可能丢失数据
+D:\Quant_2019_Cur\StkNet\Src\STKDRV.cpp(1746,29): warning C4244:  “=”: 从“double”转换到“float”，可能丢失数据
+D:\Quant_2019_Cur\StkNet\Src\STKDRV.cpp(1749,28): warning C4244:  “=”: 从“double”转换到“float”，可能丢失数据
+D:\Quant_2019_Cur\StkNet\Src\STKDRV.cpp(1752,24): warning C4244:  “=”: 从“double”转换到“float”，可能丢失数据
+D:\Quant_2019_Cur\StkNet\Src\STKDRV.cpp(1755,23): warning C4244:  “=”: 从“double”转换到“float”，可能丢失数据
+D:\Quant_2019_Cur\StkNet\Src\STKDRV.cpp(1758,31): warning C4244:  “=”: 从“double”转换到“float”，可能丢失数据
+D:\Quant_2019_Cur\StkNet\Src\STKDRV.cpp(1760,32): warning C4244:  “=”: 从“double”转换到“float”，可能丢失数据
+D:\Quant_2019_Cur\StkNet\Src\STKDRV.cpp(1763,26): warning C4244:  “=”: 从“double”转换到“float”，可能丢失数据
+D:\Quant_2019_Cur\StkNet\Src\STKDRV.cpp(1766,26): warning C4244:  “=”: 从“double”转换到“float”，可能丢失数据
+D:\Quant_2019_Cur\StkNet\Src\STKDRV.cpp(1769,32): warning C4244:  “=”: 从“double”转换到“float”，可能丢失数据
+D:\Quant_2019_Cur\StkNet\Src\STKDRV.cpp(1774,32): warning C4244:  “=”: 从“double”转换到“float”，可能丢失数据
+D:\Quant_2019_Cur\StkNet\Src\STKDRV.cpp(1776,31): warning C4244:  “=”: 从“double”转换到“float”，可能丢失数据
+D:\Quant_2019_Cur\StkNet\Src\STKDRV.cpp(1779,32): warning C4244:  “=”: 从“double”转换到“float”，可能丢失数据
+D:\Quant_2019_Cur\StkNet\Src\STKDRV.cpp(1781,31): warning C4244:  “=”: 从“double”转换到“float”，可能丢失数据
+D:\Quant_2019_Cur\StkNet\Src\STKDRV.cpp(1784,32): warning C4244:  “=”: 从“double”转换到“float”，可能丢失数据
+D:\Quant_2019_Cur\StkNet\Src\STKDRV.cpp(1786,31): warning C4244:  “=”: 从“double”转换到“float”，可能丢失数据
+D:\Quant_2019_Cur\StkNet\Src\STKDRV.cpp(1789,32): warning C4244:  “=”: 从“double”转换到“float”，可能丢失数据
+D:\Quant_2019_Cur\StkNet\Src\STKDRV.cpp(1791,31): warning C4244:  “=”: 从“double”转换到“float”，可能丢失数据
+D:\Quant_2019_Cur\StkNet\Src\STKDRV.cpp(1796,33): warning C4244:  “=”: 从“double”转换到“float”，可能丢失数据
+D:\Quant_2019_Cur\StkNet\Src\STKDRV.cpp(1801,33): warning C4244:  “=”: 从“double”转换到“float”，可能丢失数据
+D:\Quant_2019_Cur\StkNet\Src\STKDRV.cpp(1803,32): warning C4244:  “=”: 从“double”转换到“float”，可能丢失数据
+D:\Quant_2019_Cur\StkNet\Src\STKDRV.cpp(1806,33): warning C4244:  “=”: 从“double”转换到“float”，可能丢失数据
+D:\Quant_2019_Cur\StkNet\Src\STKDRV.cpp(1808,32): warning C4244:  “=”: 从“double”转换到“float”，可能丢失数据
+D:\Quant_2019_Cur\StkNet\Src\STKDRV.cpp(1811,33): warning C4244:  “=”: 从“double”转换到“float”，可能丢失数据
+D:\Quant_2019_Cur\StkNet\Src\STKDRV.cpp(1813,32): warning C4244:  “=”: 从“double”转换到“float”，可能丢失数据
+D:\Quant_2019_Cur\StkNet\Src\STKDRV.cpp(1816,33): warning C4244:  “=”: 从“double”转换到“float”，可能丢失数据
+D:\Quant_2019_Cur\StkNet\Src\STKDRV.cpp(1818,32): warning C4244:  “=”: 从“double”转换到“float”，可能丢失数据
+D:\Quant_2019_Cur\StkNet\Src\STKDRV.cpp(1599,7): warning C4101:  “nMonth”: 未引用的局部变量
+D:\Quant_2019_Cur\StkNet\Src\STKDRV.cpp(1659,8): warning C4101:  “pWrite”: 未引用的局部变量
+D:\Quant_2019_Cur\StkNet\Src\STKDRV.cpp(1660,10): warning C4101:  “fp”: 未引用的局部变量
+D:\Quant_2019_Cur\StkNet\Src\STKDRV.cpp(1830,10): warning C4101:  “m_time”: 未引用的局部变量
+D:\Quant_2019_Cur\StkNet\Src\STKDRV.cpp(2032,30): warning C4244:  “=”: 从“double”转换到“float”，可能丢失数据
+D:\Quant_2019_Cur\StkNet\Src\STKDRV.cpp(2035,29): warning C4244:  “=”: 从“double”转换到“float”，可能丢失数据
+D:\Quant_2019_Cur\StkNet\Src\STKDRV.cpp(2038,29): warning C4244:  “=”: 从“double”转换到“float”，可能丢失数据
+D:\Quant_2019_Cur\StkNet\Src\STKDRV.cpp(2041,30): warning C4244:  “=”: 从“double”转换到“float”，可能丢失数据
+D:\Quant_2019_Cur\StkNet\Src\STKDRV.cpp(2044,31): warning C4244:  “=”: 从“double”转换到“float”，可能丢失数据
+D:\Quant_2019_Cur\StkNet\Src\STKDRV.cpp(2047,28): warning C4244:  “=”: 从“double”转换到“float”，可能丢失数据
+D:\Quant_2019_Cur\StkNet\Src\STKDRV.cpp(2050,32): warning C4244:  “=”: 从“double”转换到“float”，可能丢失数据
+D:\Quant_2019_Cur\StkNet\Src\STKDRV.cpp(2053,30): warning C4244:  “=”: 从“double”转换到“float”，可能丢失数据
+D:\Quant_2019_Cur\StkNet\Src\STKDRV.cpp(2056,29): warning C4244:  “=”: 从“double”转换到“float”，可能丢失数据
+D:\Quant_2019_Cur\StkNet\Src\STKDRV.cpp(2059,24): warning C4244:  “=”: 从“double”转换到“float”，可能丢失数据
+D:\Quant_2019_Cur\StkNet\Src\STKDRV.cpp(2062,27): warning C4244:  “=”: 从“double”转换到“float”，可能丢失数据
+D:\Quant_2019_Cur\StkNet\Src\STKDRV.cpp(2065,29): warning C4244:  “=”: 从“double”转换到“float”，可能丢失数据
+D:\Quant_2019_Cur\StkNet\Src\STKDRV.cpp(2068,32): warning C4244:  “=”: 从“double”转换到“float”，可能丢失数据
+D:\Quant_2019_Cur\StkNet\Src\STKDRV.cpp(2070,33): warning C4244:  “=”: 从“double”转换到“float”，可能丢失数据
+D:\Quant_2019_Cur\StkNet\Src\STKDRV.cpp(2072,32): warning C4244:  “=”: 从“double”转换到“float”，可能丢失数据
+D:\Quant_2019_Cur\StkNet\Src\STKDRV.cpp(2074,33): warning C4244:  “=”: 从“double”转换到“float”，可能丢失数据
+D:\Quant_2019_Cur\StkNet\Src\STKDRV.cpp(2076,32): warning C4244:  “=”: 从“double”转换到“float”，可能丢失数据
+D:\Quant_2019_Cur\StkNet\Src\STKDRV.cpp(2078,33): warning C4244:  “=”: 从“double”转换到“float”，可能丢失数据
+D:\Quant_2019_Cur\StkNet\Src\STKDRV.cpp(2080,32): warning C4244:  “=”: 从“double”转换到“float”，可能丢失数据
+D:\Quant_2019_Cur\StkNet\Src\STKDRV.cpp(2082,33): warning C4244:  “=”: 从“double”转换到“float”，可能丢失数据
+D:\Quant_2019_Cur\StkNet\Src\STKDRV.cpp(2084,32): warning C4244:  “=”: 从“double”转换到“float”，可能丢失数据
+D:\Quant_2019_Cur\StkNet\Src\STKDRV.cpp(2086,33): warning C4244:  “=”: 从“double”转换到“float”，可能丢失数据
+D:\Quant_2019_Cur\StkNet\Src\STKDRV.cpp(2089,31): warning C4244:  “=”: 从“double”转换到“float”，可能丢失数据
+D:\Quant_2019_Cur\StkNet\Src\STKDRV.cpp(2091,32): warning C4244:  “=”: 从“double”转换到“float”，可能丢失数据
+D:\Quant_2019_Cur\StkNet\Src\STKDRV.cpp(2093,31): warning C4244:  “=”: 从“double”转换到“float”，可能丢失数据
+D:\Quant_2019_Cur\StkNet\Src\STKDRV.cpp(2095,32): warning C4244:  “=”: 从“double”转换到“float”，可能丢失数据
+D:\Quant_2019_Cur\StkNet\Src\STKDRV.cpp(2097,31): warning C4244:  “=”: 从“double”转换到“float”，可能丢失数据
+D:\Quant_2019_Cur\StkNet\Src\STKDRV.cpp(2099,32): warning C4244:  “=”: 从“double”转换到“float”，可能丢失数据
+D:\Quant_2019_Cur\StkNet\Src\STKDRV.cpp(2101,31): warning C4244:  “=”: 从“double”转换到“float”，可能丢失数据
+D:\Quant_2019_Cur\StkNet\Src\STKDRV.cpp(2103,32): warning C4244:  “=”: 从“double”转换到“float”，可能丢失数据
+D:\Quant_2019_Cur\StkNet\Src\STKDRV.cpp(2105,31): warning C4244:  “=”: 从“double”转换到“float”，可能丢失数据
+D:\Quant_2019_Cur\StkNet\Src\STKDRV.cpp(2107,32): warning C4244:  “=”: 从“double”转换到“float”，可能丢失数据
+D:\Quant_2019_Cur\StkNet\Src\STKDRV.cpp(2145,23): warning C4244:  “=”: 从“double”转换到“float”，可能丢失数据
+D:\Quant_2019_Cur\StkNet\Src\STKDRV.cpp(2148,24): warning C4244:  “=”: 从“double”转换到“float”，可能丢失数据
+D:\Quant_2019_Cur\StkNet\Src\STKDRV.cpp(2151,23): warning C4244:  “=”: 从“double”转换到“float”，可能丢失数据
+D:\Quant_2019_Cur\StkNet\Src\STKDRV.cpp(2154,26): warning C4244:  “=”: 从“double”转换到“float”，可能丢失数据
+D:\Quant_2019_Cur\StkNet\Src\STKDRV.cpp(2157,26): warning C4244:  “=”: 从“double”转换到“float”，可能丢失数据
+D:\Quant_2019_Cur\StkNet\Src\STKDRV.cpp(1886,7): warning C4101:  “nMonth”: 未引用的局部变量
+D:\Quant_2019_Cur\StkNet\Src\STKDRV.cpp(1948,8): warning C4101:  “pWrite”: 未引用的局部变量
+D:\Quant_2019_Cur\StkNet\Src\STKDRV.cpp(1949,10): warning C4101:  “fp”: 未引用的局部变量
+D:\Quant_2019_Cur\StkNet\Src\STKDRV.cpp(2339,27): warning C4244:  “=”: 从“double”转换到“float”，可能丢失数据
+D:\Quant_2019_Cur\StkNet\Src\STKDRV.cpp(2341,26): warning C4244:  “=”: 从“double”转换到“float”，可能丢失数据
+D:\Quant_2019_Cur\StkNet\Src\STKDRV.cpp(2343,26): warning C4244:  “=”: 从“double”转换到“float”，可能丢失数据
+D:\Quant_2019_Cur\StkNet\Src\STKDRV.cpp(2345,26): warning C4244:  “=”: 从“double”转换到“float”，可能丢失数据
+D:\Quant_2019_Cur\StkNet\Src\STKDRV.cpp(2347,25): warning C4244:  “=”: 从“double”转换到“float”，可能丢失数据
+D:\Quant_2019_Cur\StkNet\Src\STKDRV.cpp(2349,23): warning C4244:  “=”: 从“double”转换到“float”，可能丢失数据
+D:\Quant_2019_Cur\StkNet\Src\STKDRV.cpp(2351,25): warning C4244:  “=”: 从“double”转换到“float”，可能丢失数据
+D:\Quant_2019_Cur\StkNet\Src\STKDRV.cpp(2353,24): warning C4244:  “=”: 从“double”转换到“float”，可能丢失数据
+D:\Quant_2019_Cur\StkNet\Src\STKDRV.cpp(2357,32): warning C4244:  “=”: 从“double”转换到“float”，可能丢失数据
+D:\Quant_2019_Cur\StkNet\Src\STKDRV.cpp(2359,29): warning C4244:  “=”: 从“double”转换到“float”，可能丢失数据
+D:\Quant_2019_Cur\StkNet\Src\STKDRV.cpp(2361,37): warning C4244:  “=”: 从“double”转换到“float”，可能丢失数据
+D:\Quant_2019_Cur\StkNet\Src\STKDRV.cpp(2201,7): warning C4101:  “nMonth”: 未引用的局部变量
+D:\Quant_2019_Cur\StkNet\Src\STKDRV.cpp(2261,8): warning C4101:  “pWrite”: 未引用的局部变量
+D:\Quant_2019_Cur\StkNet\Src\STKDRV.cpp(2262,10): warning C4101:  “fp”: 未引用的局部变量
+D:\Quant_2019_Cur\StkNet\Src\STKDRV.cpp(2394,12): warning C4101:  “SendData”: 未引用的局部变量
+D:\Quant_2019_Cur\StkNet\Src\STKDRV.cpp(2432,12): warning C4101:  “SendData”: 未引用的局部变量
+D:\Quant_2019_Cur\StkNet\Src\STKDRV.cpp(2465,12): warning C4101:  “SendData”: 未引用的局部变量
+  STKDRVContainer.cpp
+  StkNet.cpp
+  StkReceiver.cpp
+  正在生成代码...
+  正在编译...
+  Strings.cpp
+  Tongshi.cpp
+  XMLDoc.cpp
+  正在生成代码...
+D:\Quant_2019_Cur\StkNet\Src\STKDRV.cpp(2510,9): warning C4101:  “p”: 未引用的局部变量
+D:\Program Files (x86)\Microsoft Visual Studio\2019\Community\MSBuild\Microsoft\VC\v160\Microsoft.CppBuild.targets(1264,5): warning MSB8012: TargetPath(D:\Quant_2019_Cur\StkNet\Src\..\..\Bin\StkNet.dll) does not match the Linker's OutputFile property value (D:\Quant_2019_Cur\Bin\StkNet30.dll). This may cause your project to build incorrectly. To correct this, please make sure that $(OutDir), $(TargetName) and $(TargetExt) property values match the value specified in %(Link.OutputFile).
+D:\Program Files (x86)\Microsoft Visual Studio\2019\Community\MSBuild\Microsoft\VC\v160\Microsoft.CppBuild.targets(1266,5): warning MSB8012: TargetName(StkNet) does not match the Linker's OutputFile property value (StkNet30). This may cause your project to build incorrectly. To correct this, please make sure that $(OutDir), $(TargetName) and $(TargetExt) property values match the value specified in %(Link.OutputFile).
+    正在创建库 ..\..\Lib\StkNet30.lib 和对象 ..\..\Lib\StkNet30.exp
+  StkNet_vc90.vcxproj -> D:\Quant_2019_Cur\StkNet\Src\..\..\Bin\StkNet.dll

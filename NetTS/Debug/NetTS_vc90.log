@@ -1,0 +1,111 @@
+﻿D:\Program Files (x86)\Microsoft Visual Studio\2019\Community\MSBuild\Microsoft\VC\v160\Microsoft.CppBuild.targets(438,5): warning MSB8004: Output Directory does not end with a trailing slash.  This build instance will add the slash as it is required to allow proper evaluation of the Output Directory.
+  StdAfx.cpp
+  _WIN32_WINNT not defined. Defaulting to _WIN32_WINNT_MAXVER (see WinSDKVer.h)
+  base64.cpp
+  EditSrvDlg.cpp
+  NetTS.cpp
+D:\Quant_2019_Cur\NetTS\TWSocket.h(29,1): warning C4996:  'strncpy': This function or variable may be unsafe. Consider using strncpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  ProxySetDlg.cpp
+  ProxySocket.cpp
+D:\Windows Kits\10\Include\10.0.17763.0\ucrt\string.h(338): message :  参见“strncpy”的声明
+D:\Quant_2019_Cur\NetTS\ProxySocket.cpp(64,1): warning C4996:  'inet_addr': Use inet_pton() or InetPton() instead or define _WINSOCK_DEPRECATED_NO_WARNINGS to disable deprecated API warnings
+D:\Windows Kits\10\Include\10.0.17763.0\um\WinSock2.h(1831): message :  参见“inet_addr”的声明
+D:\Quant_2019_Cur\NetTS\ProxySocket.cpp(69,1): warning C4996:  'gethostbyname': Use getaddrinfo() or GetAddrInfoW() instead or define _WINSOCK_DEPRECATED_NO_WARNINGS to disable deprecated API warnings
+D:\Windows Kits\10\Include\10.0.17763.0\um\WinSock2.h(2219): message :  参见“gethostbyname”的声明
+D:\Quant_2019_Cur\NetTS\ProxySocket.cpp(161,1): warning C4996:  'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\Windows Kits\10\Include\10.0.17763.0\ucrt\string.h(133): message :  参见“strcpy”的声明
+D:\Quant_2019_Cur\NetTS\ProxySocket.cpp(163,1): warning C4996:  'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\Windows Kits\10\Include\10.0.17763.0\ucrt\string.h(133): message :  参见“strcpy”的声明
+D:\Quant_2019_Cur\NetTS\ProxySocket.cpp(226,1): warning C4477:  “sprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 4 拥有了类型“CString”
+D:\Quant_2019_Cur\NetTS\ProxySocket.cpp(219,1): warning C4996:  'sprintf': This function or variable may be unsafe. Consider using sprintf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\Windows Kits\10\Include\10.0.17763.0\ucrt\stdio.h(1774): message :  参见“sprintf”的声明
+D:\Quant_2019_Cur\NetTS\ProxySocket.cpp(227,1): warning C4996:  'inet_ntoa': Use inet_ntop() or InetNtop() instead or define _WINSOCK_DEPRECATED_NO_WARNINGS to disable deprecated API warnings
+D:\Windows Kits\10\Include\10.0.17763.0\um\WinSock2.h(1849): message :  参见“inet_ntoa”的声明
+D:\Quant_2019_Cur\NetTS\ProxySocket.cpp(235,1): warning C4996:  'sscanf': This function or variable may be unsafe. Consider using sscanf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  QSProfile.cpp
+  SelectSrvDlg.cpp
+D:\Windows Kits\10\Include\10.0.17763.0\ucrt\stdio.h(2263): message :  参见“sscanf”的声明
+D:\Quant_2019_Cur\NetTS\TWSocket.h(29,1): warning C4996:  'strncpy': This function or variable may be unsafe. Consider using strncpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  SpTime.cpp
+D:\Windows Kits\10\Include\10.0.17763.0\ucrt\string.h(338): message :  参见“strncpy”的声明
+D:\Quant_2019_Cur\NetTS\SpTime.cpp(453,1): warning C4996:  'gmtime': This function or variable may be unsafe. Consider using gmtime_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\Windows Kits\10\Include\10.0.17763.0\ucrt\time.h(496): message :  参见“gmtime”的声明
+D:\Quant_2019_Cur\NetTS\SpTime.cpp(457,1): warning C4996:  'gmtime': This function or variable may be unsafe. Consider using gmtime_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\Windows Kits\10\Include\10.0.17763.0\ucrt\time.h(496): message :  参见“gmtime”的声明
+D:\Quant_2019_Cur\NetTS\SpTime.cpp(468,1): warning C4996:  'gmtime': This function or variable may be unsafe. Consider using gmtime_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\Windows Kits\10\Include\10.0.17763.0\ucrt\time.h(496): message :  参见“gmtime”的声明
+D:\Quant_2019_Cur\NetTS\SpTime.cpp(476,1): warning C4996:  'gmtime': This function or variable may be unsafe. Consider using gmtime_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\Windows Kits\10\Include\10.0.17763.0\ucrt\time.h(496): message :  参见“gmtime”的声明
+D:\Quant_2019_Cur\NetTS\SpTime.cpp(581,1): warning C4996:  'localtime': This function or variable may be unsafe. Consider using localtime_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\Windows Kits\10\Include\10.0.17763.0\ucrt\time.h(506): message :  参见“localtime”的声明
+D:\Quant_2019_Cur\NetTS\SpTime.cpp(592,1): warning C4996:  'gmtime': This function or variable may be unsafe. Consider using gmtime_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  Stockdrv.cpp
+D:\Windows Kits\10\Include\10.0.17763.0\ucrt\time.h(496): message :  参见“gmtime”的声明
+D:\Quant_2019_Cur\NetTS\TWSocket.h(29,1): warning C4996:  'strncpy': This function or variable may be unsafe. Consider using strncpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\Windows Kits\10\Include\10.0.17763.0\ucrt\string.h(338): message :  参见“strncpy”的声明
+D:\Quant_2019_Cur\NetTS\Stockdrv.cpp(89,1): warning C4996:  'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\Windows Kits\10\Include\10.0.17763.0\ucrt\string.h(133): message :  参见“strcpy”的声明
+D:\Quant_2019_Cur\NetTS\Stockdrv.cpp(92,1): warning C4996:  'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\Windows Kits\10\Include\10.0.17763.0\ucrt\string.h(133): message :  参见“strcpy”的声明
+D:\Quant_2019_Cur\NetTS\Stockdrv.cpp(95,1): warning C4996:  'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\Windows Kits\10\Include\10.0.17763.0\ucrt\string.h(133): message :  参见“strcpy”的声明
+D:\Quant_2019_Cur\NetTS\Stockdrv.cpp(98,1): warning C4996:  'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  tracetool.cpp
+D:\Windows Kits\10\Include\10.0.17763.0\ucrt\string.h(133): message :  参见“strcpy”的声明
+D:\Quant_2019_Cur\NetTS\tracetool.cpp(316,1): warning C4996:  'inet_addr': Use inet_pton() or InetPton() instead or define _WINSOCK_DEPRECATED_NO_WARNINGS to disable deprecated API warnings
+D:\Windows Kits\10\Include\10.0.17763.0\um\WinSock2.h(1831): message :  参见“inet_addr”的声明
+D:\Quant_2019_Cur\NetTS\tracetool.cpp(324,1): warning C4996:  'gethostbyname': Use getaddrinfo() or GetAddrInfoW() instead or define _WINSOCK_DEPRECATED_NO_WARNINGS to disable deprecated API warnings
+  TSCache.cpp
+D:\Windows Kits\10\Include\10.0.17763.0\um\WinSock2.h(2219): message :  参见“gethostbyname”的声明
+D:\Quant_2019_Cur\NetTS\TWSocket.h(29,1): warning C4996:  'strncpy': This function or variable may be unsafe. Consider using strncpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  TSWnd.cpp
+D:\Windows Kits\10\Include\10.0.17763.0\ucrt\string.h(338): message :  参见“strncpy”的声明
+D:\Quant_2019_Cur\NetTS\TSWnd.cpp(100,1): warning C4996:  'sprintf': This function or variable may be unsafe. Consider using sprintf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  TW.cpp
+D:\Windows Kits\10\Include\10.0.17763.0\ucrt\stdio.h(1774): message :  参见“sprintf”的声明
+D:\Quant_2019_Cur\NetTS\TW.cpp(80,1): warning C4996:  'itoa': The POSIX name for this item is deprecated. Instead, use the ISO C and C++ conformant name: _itoa. See online help for details.
+D:\Windows Kits\10\Include\10.0.17763.0\ucrt\stdlib.h(1323): message :  参见“itoa”的声明
+D:\Quant_2019_Cur\NetTS\TW.cpp(378,1): warning C4996:  'strncpy': This function or variable may be unsafe. Consider using strncpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\Windows Kits\10\Include\10.0.17763.0\ucrt\string.h(338): message :  参见“strncpy”的声明
+D:\Quant_2019_Cur\NetTS\TW.cpp(380,1): warning C4996:  'strncpy': This function or variable may be unsafe. Consider using strncpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\Windows Kits\10\Include\10.0.17763.0\ucrt\string.h(338): message :  参见“strncpy”的声明
+D:\Quant_2019_Cur\NetTS\TW.cpp(382,1): warning C4996:  'strncpy': This function or variable may be unsafe. Consider using strncpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\Windows Kits\10\Include\10.0.17763.0\ucrt\string.h(338): message :  参见“strncpy”的声明
+D:\Quant_2019_Cur\NetTS\TW.cpp(426,1): warning C4996:  'strncpy': This function or variable may be unsafe. Consider using strncpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\Windows Kits\10\Include\10.0.17763.0\ucrt\string.h(338): message :  参见“strncpy”的声明
+D:\Quant_2019_Cur\NetTS\TW.cpp(501,1): warning C4996:  'strncpy': This function or variable may be unsafe. Consider using strncpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\Windows Kits\10\Include\10.0.17763.0\ucrt\string.h(338): message :  参见“strncpy”的声明
+D:\Quant_2019_Cur\NetTS\TW.cpp(533,1): warning C4996:  'strncpy': This function or variable may be unsafe. Consider using strncpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\Windows Kits\10\Include\10.0.17763.0\ucrt\string.h(338): message :  参见“strncpy”的声明
+D:\Quant_2019_Cur\NetTS\TW.cpp(623,1): warning C4996:  'strncpy': This function or variable may be unsafe. Consider using strncpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\Windows Kits\10\Include\10.0.17763.0\ucrt\string.h(338): message :  参见“strncpy”的声明
+D:\Quant_2019_Cur\NetTS\TW.cpp(718,1): warning C4996:  'strncpy': This function or variable may be unsafe. Consider using strncpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\Windows Kits\10\Include\10.0.17763.0\ucrt\string.h(338): message :  参见“strncpy”的声明
+D:\Quant_2019_Cur\NetTS\TW.cpp(760,1): warning C4996:  'strncpy': This function or variable may be unsafe. Consider using strncpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\Windows Kits\10\Include\10.0.17763.0\ucrt\string.h(338): message :  参见“strncpy”的声明
+D:\Quant_2019_Cur\NetTS\TW.cpp(762,1): warning C4996:  'strcat': This function or variable may be unsafe. Consider using strcat_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  TWSocket.cpp
+D:\Windows Kits\10\Include\10.0.17763.0\ucrt\string.h(90): message :  参见“strcat”的声明
+D:\Quant_2019_Cur\NetTS\TWSocket.h(29,1): warning C4996:  'strncpy': This function or variable may be unsafe. Consider using strncpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\Windows Kits\10\Include\10.0.17763.0\ucrt\string.h(338): message :  参见“strncpy”的声明
+D:\Quant_2019_Cur\NetTS\TWSocket.cpp(40,1): warning C4996:  'strncpy': This function or variable may be unsafe. Consider using strncpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\Windows Kits\10\Include\10.0.17763.0\ucrt\string.h(338): message :  参见“strncpy”的声明
+D:\Quant_2019_Cur\NetTS\TWSocket.cpp(55,1): warning C4996:  'sprintf': This function or variable may be unsafe. Consider using sprintf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\Windows Kits\10\Include\10.0.17763.0\ucrt\stdio.h(1774): message :  参见“sprintf”的声明
+D:\Quant_2019_Cur\NetTS\TWSocket.cpp(68,1): warning C4996:  'sprintf': This function or variable may be unsafe. Consider using sprintf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\Windows Kits\10\Include\10.0.17763.0\ucrt\stdio.h(1774): message :  参见“sprintf”的声明
+D:\Quant_2019_Cur\NetTS\TWSocket.cpp(300,1): warning C4996:  'strncpy': This function or variable may be unsafe. Consider using strncpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\Windows Kits\10\Include\10.0.17763.0\ucrt\string.h(338): message :  参见“strncpy”的声明
+D:\Quant_2019_Cur\NetTS\TWSocket.cpp(302,1): warning C4996:  'strncpy': This function or variable may be unsafe. Consider using strncpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\Windows Kits\10\Include\10.0.17763.0\ucrt\string.h(338): message :  参见“strncpy”的声明
+D:\Quant_2019_Cur\NetTS\TWSocket.cpp(648,18): warning C4566:  由通用字符名称“\u00A1”表示的字符不能在当前代码页(936)中表示出来
+D:\Quant_2019_Cur\NetTS\TWSocket.cpp(648,1): warning C4996:  'sprintf': This function or variable may be unsafe. Consider using sprintf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\Windows Kits\10\Include\10.0.17763.0\ucrt\stdio.h(1774): message :  参见“sprintf”的声明
+D:\Quant_2019_Cur\NetTS\TWSocket.cpp(657,18): warning C4566:  由通用字符名称“\u00A1”表示的字符不能在当前代码页(936)中表示出来
+D:\Quant_2019_Cur\NetTS\TWSocket.cpp(657,18): warning C4566:  由通用字符名称“\u00FB”表示的字符不能在当前代码页(936)中表示出来
+D:\Quant_2019_Cur\NetTS\TWSocket.cpp(657,1): warning C4996:  'sprintf': This function or variable may be unsafe. Consider using sprintf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  正在生成代码...
+D:\Windows Kits\10\Include\10.0.17763.0\ucrt\stdio.h(1774): message :  参见“sprintf”的声明
+base64.obj : warning LNK4075: 忽略“/EDITANDCONTINUE”(由于“/INCREMENTAL:NO”规范)
+    正在创建库 .\Debug/NetTS.lib 和对象 .\Debug/NetTS.exp
+  NetTS_vc90.vcxproj -> D:\Quant_2019_Cur\NetTS\..\Bin\NetTS.dll

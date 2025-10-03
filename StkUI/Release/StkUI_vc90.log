@@ -1,0 +1,263 @@
+﻿D:\Program Files (x86)\Microsoft Visual Studio\2019\Community\MSBuild\Microsoft\VC\v160\Microsoft.CppBuild.targets(438,5): warning MSB8004: Output Directory does not end with a trailing slash.  This build instance will add the slash as it is required to allow proper evaluation of the Output Directory.
+  StdAfx.cpp
+  Automatically linking with XPFace.dll
+  Automatically linking with StkLib30.dll
+D:\Quant_2019_Cur\StkLib\Include\SpColl.h(18,1): warning C4005:  “SIZE_T_MAX”: 宏重定义
+  Automatically linking with StkNet30.dll
+D:\Windows Kits\10\Include\10.0.17763.0\shared\intsafe.h(226): message :  参见“SIZE_T_MAX”的前一个定义
+  AfxCore.cpp
+  ChildFrm.cpp
+  BaseIndexDlg.cpp
+  CloseStrategyDlg.cpp
+  DataSrcDlg.cpp
+  DownloadDlg.cpp
+  EditKDATADlg.cpp
+  ExportDest.cpp
+D:\Quant_2019_Cur\StkUI\ChildFrm.cpp(156,39): warning C4018:  “<”: 有符号/无符号不匹配
+D:\Quant_2019_Cur\StkUI\Dialog\ExportDest.cpp(49,1): warning C4996:  'access': The POSIX name for this item is deprecated. Instead, use the ISO C and C++ conformant name: _access. See online help for details.
+D:\Windows Kits\10\Include\10.0.17763.0\ucrt\corecrt_io.h(441): message :  参见“access”的声明
+D:\Quant_2019_Cur\StkUI\Dialog\ExportDest.cpp(52,1): warning C4996:  'access': The POSIX name for this item is deprecated. Instead, use the ISO C and C++ conformant name: _access. See online help for details.
+  ExportOption.cpp
+  FilterInfoDlg.cpp
+  InstallPacDlg.cpp
+  ListExportDlg.cpp
+D:\Windows Kits\10\Include\10.0.17763.0\ucrt\corecrt_io.h(441): message :  参见“access”的声明
+D:\Quant_2019_Cur\StkUI\Dialog\ListExportDlg.cpp(189,1): warning C4996:  'access': The POSIX name for this item is deprecated. Instead, use the ISO C and C++ conformant name: _access. See online help for details.
+  NetInfoDlg.cpp
+  SelectGrpDlg.cpp
+  SelectStk.cpp
+  SelectTraderDlg.cpp
+D:\Windows Kits\10\Include\10.0.17763.0\ucrt\corecrt_io.h(441): message :  参见“access”的声明
+D:\Quant_2019_Cur\StkUI\Dialog\SelectTraderDlg.cpp(76,1): warning C4996:  'access': The POSIX name for this item is deprecated. Instead, use the ISO C and C++ conformant name: _access. See online help for details.
+  SetBaseDlg.cpp
+D:\Windows Kits\10\Include\10.0.17763.0\ucrt\corecrt_io.h(441): message :  参见“access”的声明
+D:\Quant_2019_Cur\StkUI\Dialog\SetBaseDlg.cpp(166,1): warning C4996:  'access': The POSIX name for this item is deprecated. Instead, use the ISO C and C++ conformant name: _access. See online help for details.
+  SetColorDlg.cpp
+  SetColumnDlg.cpp
+  SetDrdataDlg.cpp
+D:\Windows Kits\10\Include\10.0.17763.0\ucrt\corecrt_io.h(441): message :  参见“access”的声明
+D:\Quant_2019_Cur\StkUI\Dialog\SetDrdataDlg.cpp(216,1): warning C4996:  'strncpy': This function or variable may be unsafe. Consider using strncpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\Windows Kits\10\Include\10.0.17763.0\ucrt\string.h(338): message :  参见“strncpy”的声明
+D:\Quant_2019_Cur\StkUI\Dialog\SetDrdataDlg.cpp(525,1): warning C4996:  'access': The POSIX name for this item is deprecated. Instead, use the ISO C and C++ conformant name: _access. See online help for details.
+D:\Windows Kits\10\Include\10.0.17763.0\ucrt\corecrt_io.h(441): message :  参见“access”的声明
+D:\Quant_2019_Cur\StkUI\Dialog\SetDrdataDlg.cpp(561,1): warning C4996:  'access': The POSIX name for this item is deprecated. Instead, use the ISO C and C++ conformant name: _access. See online help for details.
+  正在生成代码...
+  正在编译...
+  SetGroupDlg.cpp
+  SetKDataDlg.cpp
+D:\Windows Kits\10\Include\10.0.17763.0\ucrt\corecrt_io.h(441): message :  参见“access”的声明
+D:\Quant_2019_Cur\StkUI\Dialog\SetKDataDlg.cpp(124,1): warning C4996:  'strncpy': This function or variable may be unsafe. Consider using strncpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  SetPrpt.cpp
+D:\Windows Kits\10\Include\10.0.17763.0\ucrt\string.h(338): message :  参见“strncpy”的声明
+D:\Quant_2019_Cur\StkUI\Dialog\SetPrpt.cpp(110,1): warning C4996:  'access': The POSIX name for this item is deprecated. Instead, use the ISO C and C++ conformant name: _access. See online help for details.
+  SetRate.cpp
+  SetRule.cpp
+  SimuAddOpDlg.cpp
+D:\Windows Kits\10\Include\10.0.17763.0\ucrt\corecrt_io.h(441): message :  参见“access”的声明
+D:\Quant_2019_Cur\StkUI\Dialog\SimuAddOpDlg.cpp(136,1): warning C4996:  'strncpy': This function or variable may be unsafe. Consider using strncpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  SimuAddStockDlg.cpp
+  SimuAdvancedDlg.cpp
+  SimuRealOp.cpp
+D:\Windows Kits\10\Include\10.0.17763.0\ucrt\string.h(338): message :  参见“strncpy”的声明
+D:\Quant_2019_Cur\StkUI\Dialog\SimuRealOp.cpp(322,1): warning C4996:  'strncpy': This function or variable may be unsafe. Consider using strncpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\Windows Kits\10\Include\10.0.17763.0\ucrt\string.h(338): message :  参见“strncpy”的声明
+D:\Quant_2019_Cur\StkUI\Dialog\SimuRealOp.cpp(360,1): warning C4996:  'strncpy': This function or variable may be unsafe. Consider using strncpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  SimuReport.cpp
+  SimuStatDlg.cpp
+  TyDataDlg.cpp
+D:\Windows Kits\10\Include\10.0.17763.0\ucrt\string.h(338): message :  参见“strncpy”的声明
+D:\Quant_2019_Cur\StkUI\Dialog\TyDataDlg.cpp(33,1): warning C4996:  'access': The POSIX name for this item is deprecated. Instead, use the ISO C and C++ conformant name: _access. See online help for details.
+D:\Windows Kits\10\Include\10.0.17763.0\ucrt\corecrt_io.h(441): message :  参见“access”的声明
+D:\Quant_2019_Cur\StkUI\Dialog\TyDataDlg.cpp(35,1): warning C4996:  'access': The POSIX name for this item is deprecated. Instead, use the ISO C and C++ conformant name: _access. See online help for details.
+D:\Windows Kits\10\Include\10.0.17763.0\ucrt\corecrt_io.h(441): message :  参见“access”的声明
+D:\Quant_2019_Cur\StkUI\Dialog\TyDataDlg.cpp(135,1): warning C4996:  'access': The POSIX name for this item is deprecated. Instead, use the ISO C and C++ conformant name: _access. See online help for details.
+  UpgradeDlg.cpp
+  MainFrm.cpp
+D:\Windows Kits\10\Include\10.0.17763.0\ucrt\corecrt_io.h(441): message :  参见“access”的声明
+D:\Quant_2019_Cur\StkUI\MainFrm.cpp(664,1): warning C4996:  'strncpy': This function or variable may be unsafe. Consider using strncpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\Windows Kits\10\Include\10.0.17763.0\ucrt\string.h(338): message :  参见“strncpy”的声明
+D:\Quant_2019_Cur\StkUI\MainFrm.cpp(833,19): warning C4018:  “<”: 有符号/无符号不匹配
+D:\Quant_2019_Cur\StkUI\MainFrm.cpp(878,26): warning C4018:  “<”: 有符号/无符号不匹配
+D:\Quant_2019_Cur\StkUI\MainFrm.cpp(1025,61): warning C4996:  'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\Windows Kits\10\Include\10.0.17763.0\ucrt\string.h(133): message :  参见“strcpy”的声明
+D:\Quant_2019_Cur\StkUI\MainFrm.cpp(1246,1): warning C4996:  'strncpy': This function or variable may be unsafe. Consider using strncpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\Windows Kits\10\Include\10.0.17763.0\ucrt\string.h(338): message :  参见“strncpy”的声明
+D:\Quant_2019_Cur\StkUI\MainFrm.cpp(2755,1): warning C4996:  'access': The POSIX name for this item is deprecated. Instead, use the ISO C and C++ conformant name: _access. See online help for details.
+  36BIASDlg.cpp
+  ADDlg.cpp
+  ARBRDlg.cpp
+  ASIDlg.cpp
+  ATRDlg.cpp
+  BBIDlg.cpp
+  正在生成代码...
+  正在编译...
+  BIASDlg.cpp
+  BOLLDlg.cpp
+  CCIDlg.cpp
+  CDPDlg.cpp
+  CIDlg.cpp
+  CRDlg.cpp
+  CVDlg.cpp
+  CWDlg.cpp
+  CYODlg.cpp
+  DCYODlg.cpp
+  DJDlg.cpp
+  DMIDlg.cpp
+  DMKIDlg.cpp
+  DPERDlg.cpp
+  DPODlg.cpp
+  EMVDlg.cpp
+  HLCDlg.cpp
+  HSLDlg.cpp
+  KDJDlg.cpp
+  KSTDlg.cpp
+  正在生成代码...
+  正在编译...
+  MACDDlg.cpp
+  MADlg.cpp
+  MAOSCDlg.cpp
+  MFIDlg.cpp
+  MIKEDlg.cpp
+  MOBVDlg.cpp
+  MTMDlg.cpp
+  NVIDlg.cpp
+  NVRSIDlg.cpp
+  OBVDlg.cpp
+  OSCDlg.cpp
+  PCNTDlg.cpp
+  PSYDlg.cpp
+  PVDlg.cpp
+  PVIDlg.cpp
+  RDlg.cpp
+  REIDlg.cpp
+  ROCDlg.cpp
+  RSIDlg.cpp
+  SARDlg.cpp
+  正在生成代码...
+  正在编译...
+  SetParamDlg.cpp
+  UOSDlg.cpp
+  VMACDDlg.cpp
+  VolumeDlg.cpp
+  VRDlg.cpp
+  VROCDlg.cpp
+  VRSIDlg.cpp
+  WVADDlg.cpp
+  SListCombos.cpp
+  StaticDoc.cpp
+  StkUI.cpp
+D:\Windows Kits\10\Include\10.0.17763.0\ucrt\corecrt_io.h(441): message :  参见“access”的声明
+D:\Quant_2019_Cur\StkUI\StkUI.cpp(556,18): warning C4101:  “wp”: 未引用的局部变量
+D:\Quant_2019_Cur\StkUI\StkUI.cpp(637,1): warning C4996:  'access': The POSIX name for this item is deprecated. Instead, use the ISO C and C++ conformant name: _access. See online help for details.
+D:\Windows Kits\10\Include\10.0.17763.0\ucrt\corecrt_io.h(441): message :  参见“access”的声明
+D:\Quant_2019_Cur\StkUI\StkUI.cpp(642,1): warning C4996:  'access': The POSIX name for this item is deprecated. Instead, use the ISO C and C++ conformant name: _access. See online help for details.
+D:\Windows Kits\10\Include\10.0.17763.0\ucrt\corecrt_io.h(441): message :  参见“access”的声明
+D:\Quant_2019_Cur\StkUI\StkUI.cpp(785,1): warning C4996:  'access': The POSIX name for this item is deprecated. Instead, use the ISO C and C++ conformant name: _access. See online help for details.
+  BaseView.cpp
+  DrawTech.cpp
+  GraphView.cpp
+  GroupView.cpp
+  InfoView.cpp
+  MultiSort.cpp
+  MultiSortView.cpp
+  RealTime.cpp
+D:\Windows Kits\10\Include\10.0.17763.0\ucrt\corecrt_io.h(441): message :  参见“access”的声明
+D:\Quant_2019_Cur\StkUI\View\RealTime.cpp(1122,9): warning C4101:  “report”: 未引用的局部变量
+D:\Quant_2019_Cur\StkUI\View\RealTime.cpp(1318,1): warning C4996:  'sprintf': This function or variable may be unsafe. Consider using sprintf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\Windows Kits\10\Include\10.0.17763.0\ucrt\stdio.h(1774): message :  参见“sprintf”的声明
+D:\Quant_2019_Cur\StkUI\View\RealTime.cpp(1320,1): warning C4996:  'sprintf': This function or variable may be unsafe. Consider using sprintf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\Windows Kits\10\Include\10.0.17763.0\ucrt\stdio.h(1774): message :  参见“sprintf”的声明
+D:\Quant_2019_Cur\StkUI\View\RealTime.cpp(1322,1): warning C4996:  'sprintf': This function or variable may be unsafe. Consider using sprintf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\Windows Kits\10\Include\10.0.17763.0\ucrt\stdio.h(1774): message :  参见“sprintf”的声明
+D:\Quant_2019_Cur\StkUI\View\RealTime.cpp(1531,1): warning C4996:  'sprintf': This function or variable may be unsafe. Consider using sprintf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\Windows Kits\10\Include\10.0.17763.0\ucrt\stdio.h(1774): message :  参见“sprintf”的声明
+D:\Quant_2019_Cur\StkUI\View\RealTime.cpp(1533,1): warning C4996:  'sprintf': This function or variable may be unsafe. Consider using sprintf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\Windows Kits\10\Include\10.0.17763.0\ucrt\stdio.h(1774): message :  参见“sprintf”的声明
+D:\Quant_2019_Cur\StkUI\View\RealTime.cpp(1535,1): warning C4996:  'sprintf': This function or variable may be unsafe. Consider using sprintf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\Windows Kits\10\Include\10.0.17763.0\ucrt\stdio.h(1774): message :  参见“sprintf”的声明
+D:\Quant_2019_Cur\StkUI\View\RealTime.cpp(1929,1): warning C4996:  'sprintf': This function or variable may be unsafe. Consider using sprintf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\Windows Kits\10\Include\10.0.17763.0\ucrt\stdio.h(1774): message :  参见“sprintf”的声明
+D:\Quant_2019_Cur\StkUI\View\RealTime.cpp(1931,1): warning C4996:  'sprintf': This function or variable may be unsafe. Consider using sprintf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\Windows Kits\10\Include\10.0.17763.0\ucrt\stdio.h(1774): message :  参见“sprintf”的声明
+D:\Quant_2019_Cur\StkUI\View\RealTime.cpp(1933,1): warning C4996:  'sprintf': This function or variable may be unsafe. Consider using sprintf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\Windows Kits\10\Include\10.0.17763.0\ucrt\stdio.h(1774): message :  参见“sprintf”的声明
+D:\Quant_2019_Cur\StkUI\View\RealTime.cpp(2087,1): warning C4996:  'sprintf': This function or variable may be unsafe. Consider using sprintf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\Windows Kits\10\Include\10.0.17763.0\ucrt\stdio.h(1774): message :  参见“sprintf”的声明
+D:\Quant_2019_Cur\StkUI\View\RealTime.cpp(2089,1): warning C4996:  'sprintf': This function or variable may be unsafe. Consider using sprintf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\Windows Kits\10\Include\10.0.17763.0\ucrt\stdio.h(1774): message :  参见“sprintf”的声明
+D:\Quant_2019_Cur\StkUI\View\RealTime.cpp(2091,1): warning C4996:  'sprintf': This function or variable may be unsafe. Consider using sprintf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  RealTimeView.cpp
+D:\Windows Kits\10\Include\10.0.17763.0\ucrt\stdio.h(1774): message :  参见“sprintf”的声明
+D:\Quant_2019_Cur\StkUI\View\RealTimeView.cpp(86,8): warning C4101:  “j”: 未引用的局部变量
+D:\Quant_2019_Cur\StkUI\View\RealTimeView.cpp(383,6): warning C4101:  “i”: 未引用的局部变量
+D:\Quant_2019_Cur\StkUI\View\RealTimeView.cpp(837,42): warning C4996:  'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\Windows Kits\10\Include\10.0.17763.0\ucrt\string.h(133): message :  参见“strcpy”的声明
+D:\Quant_2019_Cur\StkUI\View\RealTimeView.cpp(850,42): warning C4996:  'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  正在生成代码...
+  正在编译...
+  SelectorView.cpp
+  Simulation.cpp
+  SimuView.cpp
+  SListView.cpp
+D:\Windows Kits\10\Include\10.0.17763.0\ucrt\string.h(133): message :  参见“strcpy”的声明
+D:\Quant_2019_Cur\StkUI\View\SListView.cpp(688,21): warning C4805:  “==”: 在操作中将类型“BOOL”与类型“bool”混合不安全
+D:\Quant_2019_Cur\StkUI\View\SListView.cpp(941,7): warning C4101:  “nId”: 未引用的局部变量
+D:\Quant_2019_Cur\StkUI\View\SListView.cpp(941,20): warning C4101:  “nLastId”: 未引用的局部变量
+D:\Quant_2019_Cur\StkUI\View\SListView.cpp(1673,39): warning C4996:  'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\Windows Kits\10\Include\10.0.17763.0\ucrt\string.h(133): message :  参见“strcpy”的声明
+D:\Quant_2019_Cur\StkUI\View\SListView.cpp(1696,53): warning C4996:  'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\Windows Kits\10\Include\10.0.17763.0\ucrt\string.h(133): message :  参见“strcpy”的声明
+D:\Quant_2019_Cur\StkUI\View\SListView.cpp(1653,1): warning C4996:  'sprintf': This function or variable may be unsafe. Consider using sprintf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\Windows Kits\10\Include\10.0.17763.0\ucrt\stdio.h(1774): message :  参见“sprintf”的声明
+D:\Quant_2019_Cur\StkUI\View\SListView.cpp(1706,1): warning C4996:  'sprintf': This function or variable may be unsafe. Consider using sprintf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\Windows Kits\10\Include\10.0.17763.0\ucrt\stdio.h(1774): message :  参见“sprintf”的声明
+D:\Quant_2019_Cur\StkUI\View\SListView.cpp(1708,1): warning C4996:  'sprintf': This function or variable may be unsafe. Consider using sprintf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  StockGraph.cpp
+  StrategyView.cpp
+  TechsView.cpp
+  WizardView.cpp
+D:\Windows Kits\10\Include\10.0.17763.0\ucrt\stdio.h(1774): message :  参见“sprintf”的声明
+D:\Quant_2019_Cur\StkUI\View\WizardView.cpp(227,1): warning C4996:  'access': The POSIX name for this item is deprecated. Instead, use the ISO C and C++ conformant name: _access. See online help for details.
+  正在生成代码...
+D:\Windows Kits\10\Include\10.0.17763.0\ucrt\corecrt_io.h(441): message :  参见“access”的声明
+  AlarmResultDlg.cpp
+  AlarmSettingDlg.cpp
+  CacheLoadDlg.cpp
+  SetBasedataDlg.cpp
+  正在生成代码...
+  GridCtrl.cpp
+D:\Quant_2019_Cur\StkUI\GridCtrl.cpp(2,10): warning C4653:  编译器选项“优化(一个或多个 /Oawstgp[y])或调试检查(一个或多个 /GZ、/RTCcsu)”与预编译头不一致；忽略当前命令行选项
+D:\Quant_2019_Cur\StkUI\GridCtrl.cpp(1774,1): warning C4996:  '_tcstok': This function or variable may be unsafe. Consider using _tcstok_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\Windows Kits\10\Include\10.0.17763.0\ucrt\tchar.h(1584): message :  参见“_tcstok”的声明
+D:\Quant_2019_Cur\StkUI\GridCtrl.cpp(1793,1): warning C4996:  '_tcstok': This function or variable may be unsafe. Consider using _tcstok_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  GridDropTarget.cpp
+D:\Windows Kits\10\Include\10.0.17763.0\ucrt\tchar.h(1584): message :  参见“_tcstok”的声明
+  InPlaceEdit.cpp
+D:\Quant_2019_Cur\StkUI\GridDropTarget.cpp(12,10): warning C4653:  编译器选项“优化(一个或多个 /Oawstgp[y])或调试检查(一个或多个 /GZ、/RTCcsu)”与预编译头不一致；忽略当前命令行选项
+  InPlaceList.cpp
+D:\Quant_2019_Cur\StkUI\InPlaceEdit.cpp(50,10): warning C4653:  编译器选项“优化(一个或多个 /Oawstgp[y])或调试检查(一个或多个 /GZ、/RTCcsu)”与预编译头不一致；忽略当前命令行选项
+  SpTime.cpp
+D:\Quant_2019_Cur\StkUI\InPlaceList.cpp(33,10): warning C4653:  编译器选项“优化(一个或多个 /Oawstgp[y])或调试检查(一个或多个 /GZ、/RTCcsu)”与预编译头不一致；忽略当前命令行选项
+D:\Quant_2019_Cur\StkUI\SpTime.cpp(11,10): warning C4653:  编译器选项“优化(一个或多个 /Oawstgp[y])或调试检查(一个或多个 /GZ、/RTCcsu)”与预编译头不一致；忽略当前命令行选项
+D:\Quant_2019_Cur\StkUI\SpTime.cpp(456,1): warning C4996:  'gmtime': This function or variable may be unsafe. Consider using gmtime_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\Windows Kits\10\Include\10.0.17763.0\ucrt\time.h(390): message :  参见“gmtime”的声明
+D:\Quant_2019_Cur\StkUI\SpTime.cpp(460,1): warning C4996:  'gmtime': This function or variable may be unsafe. Consider using gmtime_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\Windows Kits\10\Include\10.0.17763.0\ucrt\time.h(390): message :  参见“gmtime”的声明
+D:\Quant_2019_Cur\StkUI\SpTime.cpp(471,1): warning C4996:  'gmtime': This function or variable may be unsafe. Consider using gmtime_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\Windows Kits\10\Include\10.0.17763.0\ucrt\time.h(390): message :  参见“gmtime”的声明
+D:\Quant_2019_Cur\StkUI\SpTime.cpp(479,1): warning C4996:  'gmtime': This function or variable may be unsafe. Consider using gmtime_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\Windows Kits\10\Include\10.0.17763.0\ucrt\time.h(390): message :  参见“gmtime”的声明
+D:\Quant_2019_Cur\StkUI\SpTime.cpp(584,1): warning C4996:  'localtime': This function or variable may be unsafe. Consider using localtime_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\Windows Kits\10\Include\10.0.17763.0\ucrt\time.h(401): message :  参见“localtime”的声明
+D:\Quant_2019_Cur\StkUI\SpTime.cpp(595,1): warning C4996:  'gmtime': This function or variable may be unsafe. Consider using gmtime_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  TitleTip.cpp
+D:\Windows Kits\10\Include\10.0.17763.0\ucrt\time.h(390): message :  参见“gmtime”的声明
+  TSKStatusBar.cpp
+D:\Quant_2019_Cur\StkUI\TitleTip.cpp(11,10): warning C4653:  编译器选项“优化(一个或多个 /Oawstgp[y])或调试检查(一个或多个 /GZ、/RTCcsu)”与预编译头不一致；忽略当前命令行选项
+  TSKTabControl.cpp
+D:\Quant_2019_Cur\StkUI\TSKStatusBar.cpp(2,10): warning C4653:  编译器选项“优化(一个或多个 /Oawstgp[y])或调试检查(一个或多个 /GZ、/RTCcsu)”与预编译头不一致；忽略当前命令行选项
+  TSKTabManager.cpp
+D:\Quant_2019_Cur\StkUI\TSKTabControl.cpp(2,10): warning C4653:  编译器选项“优化(一个或多个 /Oawstgp[y])或调试检查(一个或多个 /GZ、/RTCcsu)”与预编译头不一致；忽略当前命令行选项
+  正在生成代码...
+D:\Quant_2019_Cur\StkUI\TSKTabManager.cpp(2,10): warning C4653:  编译器选项“优化(一个或多个 /Oawstgp[y])或调试检查(一个或多个 /GZ、/RTCcsu)”与预编译头不一致；忽略当前命令行选项
+  StkUI_vc90.vcxproj -> D:\Quant_2019_Cur\StkUI\..\Bin\GW.exe

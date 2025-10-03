@@ -1,0 +1,229 @@
+<html>
+<body>
+<pre>
+<h1>Build Log</h1>
+<h3>
+--------------------Configuration: Kline - Win32 Debug--------------------
+</h3>
+<h3>Command Lines</h3>
+Creating temporary file "C:\Users\yujia\AppData\Local\Temp\RSPD9D8.tmp" with contents
+[
+/nologo /MDd /W3 /Gm /GX /ZI /Od /D "WIN32" /D "_DEBUG" /D "_WINDOWS" /D "_AFXDLL" /Fo"Debug/" /Fd"Debug/" /FD /c 
+"D:\gpcontrol0103\KLine\Control1View.cpp"
+"D:\gpcontrol0103\KLine\Kline.cpp"
+"D:\gpcontrol0103\KLine\KlineDoc.cpp"
+"D:\gpcontrol0103\KLine\KlineEditRecord.cpp"
+"D:\gpcontrol0103\KLine\KlineEditView.cpp"
+"D:\gpcontrol0103\KLine\KlineTreeView.cpp"
+"D:\gpcontrol0103\KLine\KlineView.cpp"
+"D:\gpcontrol0103\KLine\MainFrm.cpp"
+]
+Creating command line "cl.exe @C:\Users\yujia\AppData\Local\Temp\RSPD9D8.tmp" 
+Creating temporary file "C:\Users\yujia\AppData\Local\Temp\RSPD9D9.tmp" with contents
+[
+..\StockRes_Lib\StockResLib\Debug\StockResLib.lib /nologo /subsystem:windows /incremental:yes /pdb:"Debug/KLine.pdb" /debug /machine:I386 /out:"..\KLine.exe" /pdbtype:sept /libpath:"../StockRes/debug" 
+.\Debug\Control1View.obj
+.\Debug\Kline.obj
+.\Debug\KlineData.obj
+.\Debug\KlineDate.obj
+.\Debug\KlineDateTimeCtrl.obj
+.\Debug\KlineDoc.obj
+.\Debug\KlineDownloadStatus.obj
+.\Debug\KlineEditRecord.obj
+.\Debug\KlineEditView.obj
+.\Debug\KlineList.obj
+.\Debug\KlineLoadAutoDialog.obj
+.\Debug\KlineRecord.obj
+.\Debug\KlineThread.obj
+.\Debug\KlineTreeView.obj
+.\Debug\KlineView.obj
+.\Debug\MainFrm.obj
+.\Debug\NumEdit.obj
+.\Debug\QueryNameDialog.obj
+.\Debug\SplitterWndEx.obj
+.\Debug\StdAfx.obj
+.\Debug\Kline.res
+]
+Creating command line "link.exe @C:\Users\yujia\AppData\Local\Temp\RSPD9D9.tmp"
+<h3>Output Window</h3>
+Compiling...
+Control1View.cpp
+d:\gpcontrol0103\kline\klinerecord.h(17) : warning C4101: 'i' : unreferenced local variable
+d:\gpcontrol0103\pub\pub.h(3) : warning C4005: 'GP_LONG' : macro redefinition
+        d:\gpcontrol0103\kline\klinerecord.h(9) : see previous definition of 'GP_LONG'
+d:\gpcontrol0103\kline\control1view.cpp(117) : warning C4101: 'nCurGrade' : unreferenced local variable
+d:\gpcontrol0103\kline\control1view.cpp(116) : warning C4101: 'num' : unreferenced local variable
+Generating Code...
+Compiling...
+Kline.cpp
+d:\gpcontrol0103\kline\klinerecord.h(17) : warning C4101: 'i' : unreferenced local variable
+d:\gpcontrol0103\pub\pub.h(3) : warning C4005: 'GP_LONG' : macro redefinition
+        d:\gpcontrol0103\kline\klinerecord.h(9) : see previous definition of 'GP_LONG'
+KlineDoc.cpp
+d:\gpcontrol0103\kline\klinerecord.h(9) : warning C4005: 'GP_LONG' : macro redefinition
+        d:\gpcontrol0103\pub\pub.h(3) : see previous definition of 'GP_LONG'
+d:\gpcontrol0103\kline\klinerecord.h(17) : warning C4101: 'i' : unreferenced local variable
+d:\gpcontrol0103\gpmonitor\stock_pub.h(1067) : warning C4099: 'CStock' : type name first seen using 'class' now seen using 'struct'
+        d:\gpcontrol0103\stockres\stock.h(38) : see declaration of 'CStock'
+d:\gpcontrol0103\kline\klinedoc.cpp(171) : warning C4101: 'buf' : unreferenced local variable
+d:\gpcontrol0103\kline\klinedoc.cpp(666) : warning C4518: 'int ' : storage-class or type specifier(s) unexpected here; ignored
+d:\gpcontrol0103\kline\klinedoc.cpp(666) : warning C4228: nonstandard extension used : qualifiers after comma in declarator list are ignored
+d:\gpcontrol0103\kline\klinedoc.cpp(764) : warning C4244: '=' : conversion from 'double' to 'float', possible loss of data
+d:\gpcontrol0103\kline\klinedoc.cpp(658) : warning C4101: 'nCurMaxDate' : unreferenced local variable
+d:\gpcontrol0103\kline\klinedoc.cpp(656) : warning C4101: 'real_month' : unreferenced local variable
+d:\gpcontrol0103\kline\klinedoc.cpp(652) : warning C4101: 'filename' : unreferenced local variable
+d:\gpcontrol0103\kline\klinedoc.cpp(659) : warning C4101: 'tmp' : unreferenced local variable
+d:\gpcontrol0103\kline\klinedoc.cpp(656) : warning C4101: 'real_day' : unreferenced local variable
+d:\gpcontrol0103\kline\klinedoc.cpp(656) : warning C4101: 'real_year' : unreferenced local variable
+d:\gpcontrol0103\kline\klinedoc.cpp(666) : warning C4101: 'nStartDay' : unreferenced local variable
+d:\gpcontrol0103\kline\klinedoc.cpp(664) : warning C4101: 'code' : unreferenced local variable
+d:\gpcontrol0103\kline\klinedoc.cpp(653) : warning C4101: 'fp' : unreferenced local variable
+d:\gpcontrol0103\kline\klinedoc.cpp(666) : warning C4101: 'nEndDay' : unreferenced local variable
+d:\gpcontrol0103\kline\klinedoc.cpp(1295) : warning C4800: 'int' : forcing value to bool 'true' or 'false' (performance warning)
+d:\gpcontrol0103\kline\klinedoc.cpp(1297) : warning C4800: 'int' : forcing value to bool 'true' or 'false' (performance warning)
+d:\gpcontrol0103\kline\klinedoc.cpp(1299) : warning C4800: 'int' : forcing value to bool 'true' or 'false' (performance warning)
+d:\gpcontrol0103\kline\klinedoc.cpp(1341) : warning C4518: 'int ' : storage-class or type specifier(s) unexpected here; ignored
+d:\gpcontrol0103\kline\klinedoc.cpp(1341) : warning C4228: nonstandard extension used : qualifiers after comma in declarator list are ignored
+d:\gpcontrol0103\kline\klinedoc.cpp(1464) : warning C4800: 'int' : forcing value to bool 'true' or 'false' (performance warning)
+d:\gpcontrol0103\kline\klinedoc.cpp(1543) : warning C4244: '=' : conversion from 'double' to 'float', possible loss of data
+d:\gpcontrol0103\kline\klinedoc.cpp(1332) : warning C4101: 'nCurMaxDate' : unreferenced local variable
+d:\gpcontrol0103\kline\klinedoc.cpp(1330) : warning C4101: 'real_month' : unreferenced local variable
+d:\gpcontrol0103\kline\klinedoc.cpp(1326) : warning C4101: 'filename' : unreferenced local variable
+d:\gpcontrol0103\kline\klinedoc.cpp(1333) : warning C4101: 'tmp' : unreferenced local variable
+d:\gpcontrol0103\kline\klinedoc.cpp(1330) : warning C4101: 'real_day' : unreferenced local variable
+d:\gpcontrol0103\kline\klinedoc.cpp(1330) : warning C4101: 'real_year' : unreferenced local variable
+d:\gpcontrol0103\kline\klinedoc.cpp(1341) : warning C4101: 'nStartDay' : unreferenced local variable
+d:\gpcontrol0103\kline\klinedoc.cpp(1339) : warning C4101: 'code' : unreferenced local variable
+d:\gpcontrol0103\kline\klinedoc.cpp(1327) : warning C4101: 'fp' : unreferenced local variable
+d:\gpcontrol0103\kline\klinedoc.cpp(1341) : warning C4101: 'nEndDay' : unreferenced local variable
+d:\gpcontrol0103\kline\klinedoc.cpp(1705) : warning C4518: 'int ' : storage-class or type specifier(s) unexpected here; ignored
+d:\gpcontrol0103\kline\klinedoc.cpp(1705) : warning C4228: nonstandard extension used : qualifiers after comma in declarator list are ignored
+d:\gpcontrol0103\kline\klinedoc.cpp(1913) : warning C4101: 'nGrowOrder' : unreferenced local variable
+d:\gpcontrol0103\kline\klinedoc.cpp(1846) : warning C4101: 'p' : unreferenced local variable
+d:\gpcontrol0103\kline\klinedoc.cpp(1697) : warning C4101: 'nCurMaxDate' : unreferenced local variable
+d:\gpcontrol0103\kline\klinedoc.cpp(1695) : warning C4101: 'real_month' : unreferenced local variable
+d:\gpcontrol0103\kline\klinedoc.cpp(1691) : warning C4101: 'filename' : unreferenced local variable
+d:\gpcontrol0103\kline\klinedoc.cpp(1698) : warning C4101: 'tmp' : unreferenced local variable
+d:\gpcontrol0103\kline\klinedoc.cpp(1911) : warning C4101: 'rules' : unreferenced local variable
+d:\gpcontrol0103\kline\klinedoc.cpp(1695) : warning C4101: 'real_day' : unreferenced local variable
+d:\gpcontrol0103\kline\klinedoc.cpp(1695) : warning C4101: 'real_year' : unreferenced local variable
+d:\gpcontrol0103\kline\klinedoc.cpp(1843) : warning C4101: 'sRules' : unreferenced local variable
+d:\gpcontrol0103\kline\klinedoc.cpp(1705) : warning C4101: 'nStartDay' : unreferenced local variable
+d:\gpcontrol0103\kline\klinedoc.cpp(1696) : warning C4101: 'nDate' : unreferenced local variable
+d:\gpcontrol0103\kline\klinedoc.cpp(1699) : warning C4101: 'i' : unreferenced local variable
+d:\gpcontrol0103\kline\klinedoc.cpp(1692) : warning C4101: 'fp1' : unreferenced local variable
+d:\gpcontrol0103\kline\klinedoc.cpp(1703) : warning C4101: 'code' : unreferenced local variable
+d:\gpcontrol0103\kline\klinedoc.cpp(1912) : warning C4101: 'use_rules' : unreferenced local variable
+d:\gpcontrol0103\kline\klinedoc.cpp(1847) : warning C4101: 'sAux' : unreferenced local variable
+d:\gpcontrol0103\kline\klinedoc.cpp(1843) : warning C4101: 'sUseRules' : unreferenced local variable
+d:\gpcontrol0103\kline\klinedoc.cpp(1692) : warning C4101: 'fp' : unreferenced local variable
+d:\gpcontrol0103\kline\klinedoc.cpp(1843) : warning C4101: 'sBalance' : unreferenced local variable
+d:\gpcontrol0103\kline\klinedoc.cpp(1705) : warning C4101: 'nEndDay' : unreferenced local variable
+d:\gpcontrol0103\kline\klinedoc.cpp(2021) : warning C4518: 'int ' : storage-class or type specifier(s) unexpected here; ignored
+d:\gpcontrol0103\kline\klinedoc.cpp(2021) : warning C4228: nonstandard extension used : qualifiers after comma in declarator list are ignored
+d:\gpcontrol0103\kline\klinedoc.cpp(2101) : warning C4244: '=' : conversion from 'float' to 'int', possible loss of data
+d:\gpcontrol0103\kline\klinedoc.cpp(2102) : warning C4244: '=' : conversion from 'float' to 'int', possible loss of data
+d:\gpcontrol0103\kline\klinedoc.cpp(2104) : warning C4244: '=' : conversion from 'float' to 'int', possible loss of data
+d:\gpcontrol0103\kline\klinedoc.cpp(2105) : warning C4244: '=' : conversion from 'float' to 'int', possible loss of data
+d:\gpcontrol0103\kline\klinedoc.cpp(2108) : warning C4244: '=' : conversion from 'float' to 'int', possible loss of data
+d:\gpcontrol0103\kline\klinedoc.cpp(2109) : warning C4244: '=' : conversion from 'float' to 'int', possible loss of data
+d:\gpcontrol0103\kline\klinedoc.cpp(2191) : warning C4244: '=' : conversion from 'double' to 'float', possible loss of data
+d:\gpcontrol0103\kline\klinedoc.cpp(2013) : warning C4101: 'nCurMaxDate' : unreferenced local variable
+d:\gpcontrol0103\kline\klinedoc.cpp(2011) : warning C4101: 'real_month' : unreferenced local variable
+d:\gpcontrol0103\kline\klinedoc.cpp(2007) : warning C4101: 'filename' : unreferenced local variable
+d:\gpcontrol0103\kline\klinedoc.cpp(2014) : warning C4101: 'tmp' : unreferenced local variable
+d:\gpcontrol0103\kline\klinedoc.cpp(2011) : warning C4101: 'real_day' : unreferenced local variable
+d:\gpcontrol0103\kline\klinedoc.cpp(2011) : warning C4101: 'real_year' : unreferenced local variable
+d:\gpcontrol0103\kline\klinedoc.cpp(2021) : warning C4101: 'nStartDay' : unreferenced local variable
+d:\gpcontrol0103\kline\klinedoc.cpp(2019) : warning C4101: 'code' : unreferenced local variable
+d:\gpcontrol0103\kline\klinedoc.cpp(2021) : warning C4101: 'nEndDay' : unreferenced local variable
+d:\gpcontrol0103\kline\klinedoc.cpp(2642) : warning C4101: 'b2' : unreferenced local variable
+d:\gpcontrol0103\kline\klinedoc.cpp(2641) : warning C4101: 'a6' : unreferenced local variable
+d:\gpcontrol0103\kline\klinedoc.cpp(2642) : warning C4101: 'b3' : unreferenced local variable
+d:\gpcontrol0103\kline\klinedoc.cpp(2641) : warning C4101: 'a7' : unreferenced local variable
+d:\gpcontrol0103\kline\klinedoc.cpp(2642) : warning C4101: 'b4' : unreferenced local variable
+d:\gpcontrol0103\kline\klinedoc.cpp(2641) : warning C4101: 'a8' : unreferenced local variable
+d:\gpcontrol0103\kline\klinedoc.cpp(2638) : warning C4101: 'real_month' : unreferenced local variable
+d:\gpcontrol0103\kline\klinedoc.cpp(2642) : warning C4101: 'b5' : unreferenced local variable
+d:\gpcontrol0103\kline\klinedoc.cpp(2641) : warning C4101: 'a9' : unreferenced local variable
+d:\gpcontrol0103\kline\klinedoc.cpp(2642) : warning C4101: 'b6' : unreferenced local variable
+d:\gpcontrol0103\kline\klinedoc.cpp(2642) : warning C4101: 'b7' : unreferenced local variable
+d:\gpcontrol0103\kline\klinedoc.cpp(2642) : warning C4101: 'b8' : unreferenced local variable
+d:\gpcontrol0103\kline\klinedoc.cpp(2638) : warning C4101: 'real_day' : unreferenced local variable
+d:\gpcontrol0103\kline\klinedoc.cpp(2638) : warning C4101: 'real_year' : unreferenced local variable
+d:\gpcontrol0103\kline\klinedoc.cpp(2641) : warning C4101: 'a10' : unreferenced local variable
+d:\gpcontrol0103\kline\klinedoc.cpp(2641) : warning C4101: 'a11' : unreferenced local variable
+d:\gpcontrol0103\kline\klinedoc.cpp(2641) : warning C4101: 'a12' : unreferenced local variable
+d:\gpcontrol0103\kline\klinedoc.cpp(2641) : warning C4101: 'a13' : unreferenced local variable
+d:\gpcontrol0103\kline\klinedoc.cpp(2641) : warning C4101: 'a0' : unreferenced local variable
+d:\gpcontrol0103\kline\klinedoc.cpp(2643) : warning C4101: 'year1' : unreferenced local variable
+d:\gpcontrol0103\kline\klinedoc.cpp(2641) : warning C4101: 'a14' : unreferenced local variable
+d:\gpcontrol0103\kline\klinedoc.cpp(2641) : warning C4101: 'a1' : unreferenced local variable
+d:\gpcontrol0103\kline\klinedoc.cpp(2641) : warning C4101: 'a15' : unreferenced local variable
+d:\gpcontrol0103\kline\klinedoc.cpp(2641) : warning C4101: 'a2' : unreferenced local variable
+d:\gpcontrol0103\kline\klinedoc.cpp(2641) : warning C4101: 'a16' : unreferenced local variable
+d:\gpcontrol0103\kline\klinedoc.cpp(2641) : warning C4101: 'a3' : unreferenced local variable
+d:\gpcontrol0103\kline\klinedoc.cpp(2641) : warning C4101: 'a4' : unreferenced local variable
+d:\gpcontrol0103\kline\klinedoc.cpp(2642) : warning C4101: 'b1' : unreferenced local variable
+d:\gpcontrol0103\kline\klinedoc.cpp(2641) : warning C4101: 'a5' : unreferenced local variable
+d:\gpcontrol0103\kline\klinedoc.cpp(2844) : warning C4244: '=' : conversion from 'float' to 'int', possible loss of data
+d:\gpcontrol0103\kline\klinedoc.cpp(2845) : warning C4244: '=' : conversion from 'float' to 'int', possible loss of data
+d:\gpcontrol0103\kline\klinedoc.cpp(2846) : warning C4244: '=' : conversion from 'float' to 'int', possible loss of data
+d:\gpcontrol0103\kline\klinedoc.cpp(2848) : warning C4244: '=' : conversion from 'float' to 'int', possible loss of data
+d:\gpcontrol0103\kline\klinedoc.cpp(2810) : warning C4102: 'Line_general' : unreferenced label
+d:\gpcontrol0103\kline\klinedoc.cpp(2822) : warning C4101: 'p' : unreferenced local variable
+d:\gpcontrol0103\kline\klinedoc.cpp(2780) : warning C4101: 'month' : unreferenced local variable
+d:\gpcontrol0103\kline\klinedoc.cpp(2780) : warning C4101: 'real_month' : unreferenced local variable
+d:\gpcontrol0103\kline\klinedoc.cpp(2780) : warning C4101: 'day' : unreferenced local variable
+d:\gpcontrol0103\kline\klinedoc.cpp(2780) : warning C4101: 'real_day' : unreferenced local variable
+d:\gpcontrol0103\kline\klinedoc.cpp(2780) : warning C4101: 'real_year' : unreferenced local variable
+d:\gpcontrol0103\kline\klinedoc.cpp(2780) : warning C4101: 'year' : unreferenced local variable
+d:\gpcontrol0103\kline\klinedoc.cpp(2805) : warning C4101: 'nClose' : unreferenced local variable
+d:\gpcontrol0103\kline\klinedoc.cpp(2781) : warning C4101: 'nDate' : unreferenced local variable
+d:\gpcontrol0103\kline\klinedoc.cpp(2764) : warning C4101: 'OneStock1_index' : unreferenced local variable
+d:\gpcontrol0103\kline\klinedoc.cpp(2804) : warning C4101: 'nRealDate' : unreferenced local variable
+d:\gpcontrol0103\kline\klinedoc.cpp(2961) : warning C4018: '==' : signed/unsigned mismatch
+d:\gpcontrol0103\kline\klinedoc.cpp(2961) : warning C4018: '==' : signed/unsigned mismatch
+d:\gpcontrol0103\kline\klinedoc.cpp(2961) : warning C4018: '==' : signed/unsigned mismatch
+d:\gpcontrol0103\kline\klinedoc.cpp(2979) : warning C4101: 'p' : unreferenced local variable
+d:\gpcontrol0103\kline\klinedoc.cpp(2977) : warning C4101: 'nAverDay3' : unreferenced local variable
+d:\gpcontrol0103\kline\klinedoc.cpp(2980) : warning C4101: 'sBuf' : unreferenced local variable
+d:\gpcontrol0103\kline\klinedoc.cpp(2981) : warning C4101: 'sTmp' : unreferenced local variable
+KlineEditRecord.cpp
+d:\gpcontrol0103\kline\klinerecord.h(17) : warning C4101: 'i' : unreferenced local variable
+d:\gpcontrol0103\pub\pub.h(3) : warning C4005: 'GP_LONG' : macro redefinition
+        d:\gpcontrol0103\kline\klinerecord.h(9) : see previous definition of 'GP_LONG'
+KlineEditView.cpp
+d:\gpcontrol0103\kline\klinerecord.h(17) : warning C4101: 'i' : unreferenced local variable
+d:\gpcontrol0103\pub\pub.h(3) : warning C4005: 'GP_LONG' : macro redefinition
+        d:\gpcontrol0103\kline\klinerecord.h(9) : see previous definition of 'GP_LONG'
+KlineTreeView.cpp
+d:\gpcontrol0103\kline\klinerecord.h(17) : warning C4101: 'i' : unreferenced local variable
+d:\gpcontrol0103\pub\pub.h(3) : warning C4005: 'GP_LONG' : macro redefinition
+        d:\gpcontrol0103\kline\klinerecord.h(9) : see previous definition of 'GP_LONG'
+d:\gpcontrol0103\kline\klinetreeview.cpp(448) : warning C4101: 'pbuf' : unreferenced local variable
+d:\gpcontrol0103\kline\klinetreeview.cpp(450) : warning C4101: 'num' : unreferenced local variable
+KlineView.cpp
+d:\gpcontrol0103\kline\klinerecord.h(17) : warning C4101: 'i' : unreferenced local variable
+d:\gpcontrol0103\pub\pub.h(3) : warning C4005: 'GP_LONG' : macro redefinition
+        d:\gpcontrol0103\kline\klinerecord.h(9) : see previous definition of 'GP_LONG'
+d:\gpcontrol0103\kline\klineview.cpp(597) : warning C4101: 'nNum' : unreferenced local variable
+d:\gpcontrol0103\kline\klineview.cpp(520) : warning C4101: 'nPenNumber' : unreferenced local variable
+d:\gpcontrol0103\kline\klineview.cpp(781) : warning C4244: '=' : conversion from 'double' to 'float', possible loss of data
+d:\gpcontrol0103\kline\klineview.cpp(789) : warning C4244: '=' : conversion from 'double' to 'float', possible loss of data
+MainFrm.cpp
+d:\gpcontrol0103\kline\klinerecord.h(17) : warning C4101: 'i' : unreferenced local variable
+d:\gpcontrol0103\pub\pub.h(3) : warning C4005: 'GP_LONG' : macro redefinition
+        d:\gpcontrol0103\kline\klinerecord.h(9) : see previous definition of 'GP_LONG'
+Generating Code...
+Linking...
+   Creating library ..\KLine.lib and object ..\KLine.exp
+LINK : warning LNK4098: defaultlib "LIBCD" conflicts with use of other libs; use /NODEFAULTLIB:library
+
+
+
+<h3>Results</h3>
+KLine.exe - 0 error(s), 150 warning(s)
+</pre>
+</body>
+</html>

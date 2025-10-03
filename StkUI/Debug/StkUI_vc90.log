@@ -1,0 +1,2 @@
+﻿d:\Program Files (x86)\Microsoft Visual Studio\2019\Community\Msbuild\Microsoft\VC\v160\Microsoft.CppBuild.targets(438,5): warning MSB8004: Output 目录未以斜杠结尾。  此生成实例将添加斜杠，因为必须有这个斜杠才能正确计算 Output 目录。
+  StkUI_vc90.vcxproj -> D:\Quant_2019_Cur\StkUI\..\Bin\GW1.exe

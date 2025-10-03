@@ -1,0 +1,36 @@
+﻿D:\Program Files (x86)\Microsoft Visual Studio\2019\Community\MSBuild\Microsoft\VC\v160\Microsoft.CppBuild.targets(438,5): warning MSB8004: Output Directory does not end with a trailing slash.  This build instance will add the slash as it is required to allow proper evaluation of the Output Directory.
+  StdAfx.cpp
+  _WIN32_WINNT not defined. Defaulting to _WIN32_WINNT_MAXVER (see WinSDKVer.h)
+  base64.cpp
+  EditSrvDlg.cpp
+  NetTS.cpp
+  ProxySetDlg.cpp
+  ProxySocket.cpp
+D:\Quant_2019_Cur\NetTS\ProxySocket.cpp(64,1): warning C4996:  'inet_addr': Use inet_pton() or InetPton() instead or define _WINSOCK_DEPRECATED_NO_WARNINGS to disable deprecated API warnings
+D:\Windows Kits\10\Include\10.0.17763.0\um\WinSock2.h(1831): message :  参见“inet_addr”的声明
+D:\Quant_2019_Cur\NetTS\ProxySocket.cpp(69,1): warning C4996:  'gethostbyname': Use getaddrinfo() or GetAddrInfoW() instead or define _WINSOCK_DEPRECATED_NO_WARNINGS to disable deprecated API warnings
+D:\Windows Kits\10\Include\10.0.17763.0\um\WinSock2.h(2219): message :  参见“gethostbyname”的声明
+D:\Quant_2019_Cur\NetTS\ProxySocket.cpp(226,1): warning C4477:  “sprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 4 拥有了类型“CString”
+D:\Quant_2019_Cur\NetTS\ProxySocket.cpp(227,1): warning C4996:  'inet_ntoa': Use inet_ntop() or InetNtop() instead or define _WINSOCK_DEPRECATED_NO_WARNINGS to disable deprecated API warnings
+  QSProfile.cpp
+  SelectSrvDlg.cpp
+  SpTime.cpp
+  Stockdrv.cpp
+  tracetool.cpp
+D:\Windows Kits\10\Include\10.0.17763.0\um\WinSock2.h(1849): message :  参见“inet_ntoa”的声明
+D:\Quant_2019_Cur\NetTS\tracetool.cpp(316,1): warning C4996:  'inet_addr': Use inet_pton() or InetPton() instead or define _WINSOCK_DEPRECATED_NO_WARNINGS to disable deprecated API warnings
+D:\Windows Kits\10\Include\10.0.17763.0\um\WinSock2.h(1831): message :  参见“inet_addr”的声明
+D:\Quant_2019_Cur\NetTS\tracetool.cpp(324,1): warning C4996:  'gethostbyname': Use getaddrinfo() or GetAddrInfoW() instead or define _WINSOCK_DEPRECATED_NO_WARNINGS to disable deprecated API warnings
+  TSCache.cpp
+  TSWnd.cpp
+  TW.cpp
+D:\Windows Kits\10\Include\10.0.17763.0\um\WinSock2.h(2219): message :  参见“gethostbyname”的声明
+D:\Quant_2019_Cur\NetTS\TW.cpp(80,1): warning C4996:  'itoa': The POSIX name for this item is deprecated. Instead, use the ISO C and C++ conformant name: _itoa. See online help for details.
+  TWSocket.cpp
+D:\Windows Kits\10\Include\10.0.17763.0\ucrt\stdlib.h(1323): message :  参见“itoa”的声明
+D:\Quant_2019_Cur\NetTS\TWSocket.cpp(648,18): warning C4566:  由通用字符名称“\u00A1”表示的字符不能在当前代码页(936)中表示出来
+D:\Quant_2019_Cur\NetTS\TWSocket.cpp(657,18): warning C4566:  由通用字符名称“\u00A1”表示的字符不能在当前代码页(936)中表示出来
+  正在生成代码...
+D:\Quant_2019_Cur\NetTS\TWSocket.cpp(657,18): warning C4566:  由通用字符名称“\u00FB”表示的字符不能在当前代码页(936)中表示出来
+    正在创建库 .\Release/NetTS.lib 和对象 .\Release/NetTS.exp
+  NetTS_vc90.vcxproj -> D:\Quant_2019_Cur\NetTS\..\Bin\NetTS.dll

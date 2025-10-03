@@ -1,0 +1,15 @@
+﻿D:\Program Files (x86)\Microsoft Visual Studio\2019\Community\MSBuild\Microsoft\VC\v160\Microsoft.CppBuild.targets(438,5): warning MSB8004: Output Directory does not end with a trailing slash.  This build instance will add the slash as it is required to allow proper evaluation of the Output Directory.
+  StdAfx.cpp
+  Dialogs.cpp
+  Dibapi.cpp
+  HyperLink.cpp
+  MagicEdit.cpp
+  ModulVer.cpp
+  SplashDlg.cpp
+  XFDialog.cpp
+D:\Quant_2019_Cur\XPFace\Src\XFDialog.cpp(180,1): warning C4005:  “_countof”: 宏重定义
+  XPFace.cpp
+  正在生成代码...
+D:\Windows Kits\10\Include\10.0.17763.0\ucrt\stdlib.h(23): message :  参见“_countof”的前一个定义
+    正在创建库 ..\..\Lib\XPFace.lib 和对象 ..\..\Lib\XPFace.exp
+  XPFace_vc90.vcxproj -> D:\Quant_2019_Cur\XPFace\Src\..\..\Bin\XPFace.dll

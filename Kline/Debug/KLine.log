@@ -1,0 +1,772 @@
+﻿C:\Program Files (x86)\MSBuild\Microsoft.Cpp\v4.0\V110\Microsoft.CppClean.targets(75,5): warning : 对路径“D:\QUANT_2019_CUR\BIN\KLINE.EXE”的访问被拒绝。
+C:\Program Files (x86)\MSBuild\Microsoft.Cpp\v4.0\V110\Microsoft.CppClean.targets(75,5): warning : 对路径“D:\Quant_2019_Cur\bin\Kline.exe”的访问被拒绝。
+C:\Program Files (x86)\MSBuild\Microsoft.Cpp\v4.0\V110\Microsoft.CppBuild.targets(346,5): warning MSB8004: Output Directory does not end with a trailing slash.  This build instance will add the slash as it is required to allow proper evaluation of the Output Directory.
+  StdAfx.cpp
+  _WIN32_WINNT not defined. Defaulting to _WIN32_WINNT_MAXVER (see WinSDKVer.h)
+  StockThs.cpp
+d:\quant_2019_cur\kline\stockths.cpp(73): warning C4996: 'sprintf': This function or variable may be unsafe. Consider using sprintf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\stdio.h(357) : 参见“sprintf”的声明
+d:\quant_2019_cur\kline\stockths.cpp(75): warning C4996: 'fopen': This function or variable may be unsafe. Consider using fopen_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\stdio.h(218) : 参见“fopen”的声明
+d:\quant_2019_cur\kline\stockths.cpp(76): warning C4996: 'sprintf': This function or variable may be unsafe. Consider using sprintf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\stdio.h(357) : 参见“sprintf”的声明
+d:\quant_2019_cur\kline\stockths.cpp(77): warning C4996: 'fopen': This function or variable may be unsafe. Consider using fopen_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\stdio.h(218) : 参见“fopen”的声明
+d:\quant_2019_cur\kline\stockths.cpp(196): warning C4305: “=”: 从“double”到“float”截断
+d:\quant_2019_cur\kline\stockths.cpp(202): warning C4244: “=”: 从“float”转换到“int”，可能丢失数据
+d:\quant_2019_cur\kline\stockths.cpp(277): warning C4996: 'sprintf': This function or variable may be unsafe. Consider using sprintf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\stdio.h(357) : 参见“sprintf”的声明
+d:\quant_2019_cur\kline\stockths.cpp(67): warning C4101: “day”: 未引用的局部变量
+d:\quant_2019_cur\kline\stockths.cpp(116): warning C4101: “volume1”: 未引用的局部变量
+d:\quant_2019_cur\kline\stockths.cpp(105): warning C4101: “a”: 未引用的局部变量
+d:\quant_2019_cur\kline\stockths.cpp(115): warning C4101: “close1”: 未引用的局部变量
+d:\quant_2019_cur\kline\stockths.cpp(114): warning C4101: “min1”: 未引用的局部变量
+d:\quant_2019_cur\kline\stockths.cpp(67): warning C4101: “real_month”: 未引用的局部变量
+d:\quant_2019_cur\kline\stockths.cpp(112): warning C4101: “open1”: 未引用的局部变量
+d:\quant_2019_cur\kline\stockths.cpp(85): warning C4101: “fp1”: 未引用的局部变量
+d:\quant_2019_cur\kline\stockths.cpp(110): warning C4101: “p2”: 未引用的局部变量
+d:\quant_2019_cur\kline\stockths.cpp(67): warning C4101: “month”: 未引用的局部变量
+d:\quant_2019_cur\kline\stockths.cpp(68): warning C4101: “nDate”: 未引用的局部变量
+d:\quant_2019_cur\kline\stockths.cpp(87): warning C4101: “nClose”: 未引用的局部变量
+d:\quant_2019_cur\kline\stockths.cpp(105): warning C4101: “b”: 未引用的局部变量
+d:\quant_2019_cur\kline\stockths.cpp(104): warning C4101: “p3”: 未引用的局部变量
+d:\quant_2019_cur\kline\stockths.cpp(104): warning C4101: “p1”: 未引用的局部变量
+d:\quant_2019_cur\kline\stockths.cpp(96): warning C4101: “buf”: 未引用的局部变量
+d:\quant_2019_cur\kline\stockths.cpp(113): warning C4101: “max1”: 未引用的局部变量
+d:\quant_2019_cur\kline\stockths.cpp(86): warning C4101: “nRealDate”: 未引用的局部变量
+d:\quant_2019_cur\kline\stockths.cpp(67): warning C4101: “year”: 未引用的局部变量
+d:\quant_2019_cur\kline\stockths.cpp(109): warning C4101: “buf1”: 未引用的局部变量
+d:\quant_2019_cur\kline\stockths.cpp(67): warning C4101: “real_day”: 未引用的局部变量
+d:\quant_2019_cur\kline\stockths.cpp(67): warning C4101: “real_year”: 未引用的局部变量
+d:\quant_2019_cur\kline\stockths.cpp(474): warning C4996: 'fopen': This function or variable may be unsafe. Consider using fopen_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\stdio.h(218) : 参见“fopen”的声明
+d:\quant_2019_cur\kline\stockths.cpp(509): warning C4996: 'fopen': This function or variable may be unsafe. Consider using fopen_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\stdio.h(218) : 参见“fopen”的声明
+d:\quant_2019_cur\kline\stockths.cpp(533): warning C4996: 'fopen': This function or variable may be unsafe. Consider using fopen_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\stdio.h(218) : 参见“fopen”的声明
+d:\quant_2019_cur\kline\stockths.cpp(581): warning C4996: 'fopen': This function or variable may be unsafe. Consider using fopen_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\stdio.h(218) : 参见“fopen”的声明
+d:\quant_2019_cur\kline\stockths.cpp(438): warning C4101: “p”: 未引用的局部变量
+d:\quant_2019_cur\kline\stockths.cpp(437): warning C4101: “pint”: 未引用的局部变量
+d:\quant_2019_cur\kline\stockths.cpp(436): warning C4101: “buf”: 未引用的局部变量
+d:\quant_2019_cur\kline\stockths.cpp(439): warning C4101: “filename”: 未引用的局部变量
+d:\quant_2019_cur\kline\stockths.cpp(720): warning C4996: 'sprintf': This function or variable may be unsafe. Consider using sprintf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\stdio.h(357) : 参见“sprintf”的声明
+d:\quant_2019_cur\kline\stockths.cpp(721): warning C4996: 'sprintf': This function or variable may be unsafe. Consider using sprintf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\stdio.h(357) : 参见“sprintf”的声明
+d:\quant_2019_cur\kline\stockths.cpp(724): warning C4996: 'sprintf': This function or variable may be unsafe. Consider using sprintf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\stdio.h(357) : 参见“sprintf”的声明
+d:\quant_2019_cur\kline\stockths.cpp(725): warning C4996: 'sprintf': This function or variable may be unsafe. Consider using sprintf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\stdio.h(357) : 参见“sprintf”的声明
+d:\quant_2019_cur\kline\stockths.cpp(727): warning C4996: 'fopen': This function or variable may be unsafe. Consider using fopen_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\stdio.h(218) : 参见“fopen”的声明
+d:\quant_2019_cur\kline\stockths.cpp(728): warning C4996: 'fopen': This function or variable may be unsafe. Consider using fopen_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\stdio.h(218) : 参见“fopen”的声明
+d:\quant_2019_cur\kline\stockths.cpp(705): warning C4101: “day”: 未引用的局部变量
+d:\quant_2019_cur\kline\stockths.cpp(705): warning C4101: “real_month”: 未引用的局部变量
+d:\quant_2019_cur\kline\stockths.cpp(705): warning C4101: “month”: 未引用的局部变量
+d:\quant_2019_cur\kline\stockths.cpp(706): warning C4101: “nDate”: 未引用的局部变量
+d:\quant_2019_cur\kline\stockths.cpp(654): warning C4101: “OneStock1_index”: 未引用的局部变量
+d:\quant_2019_cur\kline\stockths.cpp(705): warning C4101: “year”: 未引用的局部变量
+d:\quant_2019_cur\kline\stockths.cpp(705): warning C4101: “real_day”: 未引用的局部变量
+d:\quant_2019_cur\kline\stockths.cpp(705): warning C4101: “real_year”: 未引用的局部变量
+  StockDzh.cpp
+d:\quant_2019_cur\kline\stockdzh.cpp(70): warning C4996: 'sprintf': This function or variable may be unsafe. Consider using sprintf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\stdio.h(357) : 参见“sprintf”的声明
+d:\quant_2019_cur\kline\stockdzh.cpp(71): warning C4996: 'fopen': This function or variable may be unsafe. Consider using fopen_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\stdio.h(218) : 参见“fopen”的声明
+d:\quant_2019_cur\kline\stockdzh.cpp(81): warning C4996: 'sprintf': This function or variable may be unsafe. Consider using sprintf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\stdio.h(357) : 参见“sprintf”的声明
+d:\quant_2019_cur\kline\stockdzh.cpp(83): warning C4996: 'sprintf': This function or variable may be unsafe. Consider using sprintf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\stdio.h(357) : 参见“sprintf”的声明
+d:\quant_2019_cur\kline\stockdzh.cpp(85): warning C4996: 'fopen': This function or variable may be unsafe. Consider using fopen_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\stdio.h(218) : 参见“fopen”的声明
+d:\quant_2019_cur\kline\stockdzh.cpp(170): warning C4102: “Line_general”: 未引用的标签
+d:\quant_2019_cur\kline\stockdzh.cpp(63): warning C4101: “day”: 未引用的局部变量
+d:\quant_2019_cur\kline\stockdzh.cpp(63): warning C4101: “real_month”: 未引用的局部变量
+d:\quant_2019_cur\kline\stockdzh.cpp(89): warning C4101: “fp1”: 未引用的局部变量
+d:\quant_2019_cur\kline\stockdzh.cpp(63): warning C4101: “month”: 未引用的局部变量
+d:\quant_2019_cur\kline\stockdzh.cpp(64): warning C4101: “nDate”: 未引用的局部变量
+d:\quant_2019_cur\kline\stockdzh.cpp(91): warning C4101: “nClose”: 未引用的局部变量
+d:\quant_2019_cur\kline\stockdzh.cpp(47): warning C4101: “OneStock1_index”: 未引用的局部变量
+d:\quant_2019_cur\kline\stockdzh.cpp(90): warning C4101: “nRealDate”: 未引用的局部变量
+d:\quant_2019_cur\kline\stockdzh.cpp(63): warning C4101: “year”: 未引用的局部变量
+d:\quant_2019_cur\kline\stockdzh.cpp(63): warning C4101: “real_day”: 未引用的局部变量
+d:\quant_2019_cur\kline\stockdzh.cpp(63): warning C4101: “real_year”: 未引用的局部变量
+d:\quant_2019_cur\kline\stockdzh.cpp(228): warning C4101: “p”: 未引用的局部变量
+d:\quant_2019_cur\kline\stockdzh.cpp(230): warning C4101: “buf”: 未引用的局部变量
+d:\quant_2019_cur\kline\stockdzh.cpp(310): warning C4996: 'fopen': This function or variable may be unsafe. Consider using fopen_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\stdio.h(218) : 参见“fopen”的声明
+d:\quant_2019_cur\kline\stockdzh.cpp(365): warning C4996: 'fopen': This function or variable may be unsafe. Consider using fopen_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\stdio.h(218) : 参见“fopen”的声明
+d:\quant_2019_cur\kline\stockdzh.cpp(285): warning C4101: “p”: 未引用的局部变量
+d:\quant_2019_cur\kline\stockdzh.cpp(284): warning C4101: “pint”: 未引用的局部变量
+d:\quant_2019_cur\kline\stockdzh.cpp(283): warning C4101: “buf”: 未引用的局部变量
+d:\quant_2019_cur\kline\stockdzh.cpp(286): warning C4101: “filename”: 未引用的局部变量
+  Stock.cpp
+d:\quant_2019_cur\kline\stock.cpp(45): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\string.h(110) : 参见“strcpy”的声明
+d:\quant_2019_cur\kline\stock.cpp(46): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\string.h(110) : 参见“strcpy”的声明
+d:\quant_2019_cur\kline\stock.cpp(47): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\string.h(110) : 参见“strcpy”的声明
+d:\quant_2019_cur\kline\stock.cpp(48): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\string.h(110) : 参见“strcpy”的声明
+  SplitterWndEx.cpp
+  _WIN32_WINNT not defined. Defaulting to _WIN32_WINNT_MAXVER (see WinSDKVer.h)
+  QueryNameDialog.cpp
+  _WIN32_WINNT not defined. Defaulting to _WIN32_WINNT_MAXVER (see WinSDKVer.h)
+  NumEdit.cpp
+  _WIN32_WINNT not defined. Defaulting to _WIN32_WINNT_MAXVER (see WinSDKVer.h)
+d:\quant_2019_cur\kline\klinerecord.h(16): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\string.h(110) : 参见“strcpy”的声明
+d:\quant_2019_cur\kline\klinerecord.h(17): warning C4101: “i”: 未引用的局部变量
+d:\quant_2019_cur\kline\klinerecord.h(29): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\string.h(110) : 参见“strcpy”的声明
+d:\quant_2019_cur\kline\klinerecord.h(30): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\string.h(110) : 参见“strcpy”的声明
+d:\quant_2019_cur\kline\klinerecord.h(32): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\string.h(110) : 参见“strcpy”的声明
+d:\quant_2019_cur\kline\klinerecord.h(38): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\string.h(110) : 参见“strcpy”的声明
+d:\quant_2019_cur\kline\klinerecord.h(39): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\string.h(110) : 参见“strcpy”的声明
+d:\quant_2019_cur\kline\klinerecord.h(45): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\string.h(110) : 参见“strcpy”的声明
+d:\quant_2019_cur\kline\numedit.cpp(46): warning C4996: 'sscanf': This function or variable may be unsafe. Consider using sscanf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\stdio.h(311) : 参见“sscanf”的声明
+d:\quant_2019_cur\kline\numedit.cpp(56): warning C4996: 'sscanf': This function or variable may be unsafe. Consider using sscanf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\stdio.h(311) : 参见“sscanf”的声明
+d:\quant_2019_cur\kline\numedit.cpp(89): warning C4996: 'sscanf': This function or variable may be unsafe. Consider using sscanf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\stdio.h(311) : 参见“sscanf”的声明
+  MainFrm.cpp
+  _WIN32_WINNT not defined. Defaulting to _WIN32_WINNT_MAXVER (see WinSDKVer.h)
+d:\quant_2019_cur\kline\klinerecord.h(16): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\string.h(110) : 参见“strcpy”的声明
+d:\quant_2019_cur\kline\klinerecord.h(17): warning C4101: “i”: 未引用的局部变量
+d:\quant_2019_cur\kline\klinerecord.h(29): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\string.h(110) : 参见“strcpy”的声明
+d:\quant_2019_cur\kline\klinerecord.h(30): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\string.h(110) : 参见“strcpy”的声明
+d:\quant_2019_cur\kline\klinerecord.h(32): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\string.h(110) : 参见“strcpy”的声明
+d:\quant_2019_cur\kline\klinerecord.h(38): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\string.h(110) : 参见“strcpy”的声明
+d:\quant_2019_cur\kline\klinerecord.h(39): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\string.h(110) : 参见“strcpy”的声明
+d:\quant_2019_cur\kline\klinerecord.h(45): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\string.h(110) : 参见“strcpy”的声明
+d:\quant_2019_cur\stkbacktest\pub.h(3): warning C4005: “GP_LONG”: 宏重定义
+          d:\quant_2019_cur\kline\klinerecord.h(9) : 参见“GP_LONG”的前一个定义
+  KlineView.cpp
+  _WIN32_WINNT not defined. Defaulting to _WIN32_WINNT_MAXVER (see WinSDKVer.h)
+d:\quant_2019_cur\kline\klinerecord.h(16): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\string.h(110) : 参见“strcpy”的声明
+d:\quant_2019_cur\kline\klinerecord.h(17): warning C4101: “i”: 未引用的局部变量
+d:\quant_2019_cur\kline\klinerecord.h(29): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\string.h(110) : 参见“strcpy”的声明
+d:\quant_2019_cur\kline\klinerecord.h(30): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\string.h(110) : 参见“strcpy”的声明
+d:\quant_2019_cur\kline\klinerecord.h(32): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\string.h(110) : 参见“strcpy”的声明
+d:\quant_2019_cur\kline\klinerecord.h(38): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\string.h(110) : 参见“strcpy”的声明
+d:\quant_2019_cur\kline\klinerecord.h(39): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\string.h(110) : 参见“strcpy”的声明
+d:\quant_2019_cur\kline\klinerecord.h(45): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\string.h(110) : 参见“strcpy”的声明
+d:\quant_2019_cur\stkbacktest\pub.h(3): warning C4005: “GP_LONG”: 宏重定义
+          d:\quant_2019_cur\kline\klinerecord.h(9) : 参见“GP_LONG”的前一个定义
+  Change your target platform to Windows 7 or below if your application requires backward compatibility for the ADO interface.
+d:\quant_2019_cur\kline\klineview.cpp(341): warning C4996: 'sprintf': This function or variable may be unsafe. Consider using sprintf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\stdio.h(357) : 参见“sprintf”的声明
+d:\quant_2019_cur\kline\klineview.cpp(345): warning C4996: 'sprintf': This function or variable may be unsafe. Consider using sprintf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\stdio.h(357) : 参见“sprintf”的声明
+d:\quant_2019_cur\kline\klineview.cpp(346): warning C4996: 'strcat': This function or variable may be unsafe. Consider using strcat_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\string.h(115) : 参见“strcat”的声明
+d:\quant_2019_cur\kline\klineview.cpp(352): warning C4996: 'sprintf': This function or variable may be unsafe. Consider using sprintf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\stdio.h(357) : 参见“sprintf”的声明
+d:\quant_2019_cur\kline\klineview.cpp(353): warning C4996: 'strcat': This function or variable may be unsafe. Consider using strcat_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\string.h(115) : 参见“strcat”的声明
+d:\quant_2019_cur\kline\klineview.cpp(632): warning C4996: 'strncpy': This function or variable may be unsafe. Consider using strncpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\string.h(191) : 参见“strncpy”的声明
+d:\quant_2019_cur\kline\klineview.cpp(597): warning C4101: “nNum”: 未引用的局部变量
+d:\quant_2019_cur\kline\klineview.cpp(520): warning C4101: “nPenNumber”: 未引用的局部变量
+d:\quant_2019_cur\kline\klineview.cpp(781): warning C4244: “=”: 从“double”转换到“float”，可能丢失数据
+d:\quant_2019_cur\kline\klineview.cpp(789): warning C4244: “=”: 从“double”转换到“float”，可能丢失数据
+d:\quant_2019_cur\kline\klineview.cpp(1231): warning C4996: 'sprintf': This function or variable may be unsafe. Consider using sprintf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\stdio.h(357) : 参见“sprintf”的声明
+d:\quant_2019_cur\kline\klineview.cpp(1232): warning C4996: 'sprintf': This function or variable may be unsafe. Consider using sprintf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\stdio.h(357) : 参见“sprintf”的声明
+d:\quant_2019_cur\kline\klineview.cpp(1261): warning C4996: 'sprintf': This function or variable may be unsafe. Consider using sprintf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\stdio.h(357) : 参见“sprintf”的声明
+d:\quant_2019_cur\kline\klineview.cpp(1262): warning C4996: 'sprintf': This function or variable may be unsafe. Consider using sprintf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\stdio.h(357) : 参见“sprintf”的声明
+  KlineTreeView.cpp
+  _WIN32_WINNT not defined. Defaulting to _WIN32_WINNT_MAXVER (see WinSDKVer.h)
+d:\quant_2019_cur\kline\klinerecord.h(16): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\string.h(110) : 参见“strcpy”的声明
+d:\quant_2019_cur\kline\klinerecord.h(17): warning C4101: “i”: 未引用的局部变量
+d:\quant_2019_cur\kline\klinerecord.h(29): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\string.h(110) : 参见“strcpy”的声明
+d:\quant_2019_cur\kline\klinerecord.h(30): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\string.h(110) : 参见“strcpy”的声明
+d:\quant_2019_cur\kline\klinerecord.h(32): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\string.h(110) : 参见“strcpy”的声明
+d:\quant_2019_cur\kline\klinerecord.h(38): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\string.h(110) : 参见“strcpy”的声明
+d:\quant_2019_cur\kline\klinerecord.h(39): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\string.h(110) : 参见“strcpy”的声明
+d:\quant_2019_cur\kline\klinerecord.h(45): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\string.h(110) : 参见“strcpy”的声明
+d:\quant_2019_cur\stkbacktest\pub.h(3): warning C4005: “GP_LONG”: 宏重定义
+          d:\quant_2019_cur\kline\klinerecord.h(9) : 参见“GP_LONG”的前一个定义
+  Change your target platform to Windows 7 or below if your application requires backward compatibility for the ADO interface.
+d:\quant_2019_cur\kline\klinetreeview.cpp(161): warning C4996: 'sprintf': This function or variable may be unsafe. Consider using sprintf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\stdio.h(357) : 参见“sprintf”的声明
+d:\quant_2019_cur\kline\klinetreeview.cpp(162): warning C4996: 'sprintf': This function or variable may be unsafe. Consider using sprintf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\stdio.h(357) : 参见“sprintf”的声明
+d:\quant_2019_cur\kline\klinetreeview.cpp(169): warning C4996: 'fopen': This function or variable may be unsafe. Consider using fopen_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\stdio.h(218) : 参见“fopen”的声明
+d:\quant_2019_cur\kline\klinetreeview.cpp(175): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\string.h(110) : 参见“strcpy”的声明
+d:\quant_2019_cur\kline\klinetreeview.cpp(182): warning C4996: 'strncpy': This function or variable may be unsafe. Consider using strncpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\string.h(191) : 参见“strncpy”的声明
+d:\quant_2019_cur\kline\klinetreeview.cpp(183): warning C4996: 'strncpy': This function or variable may be unsafe. Consider using strncpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\string.h(191) : 参见“strncpy”的声明
+d:\quant_2019_cur\kline\klinetreeview.cpp(185): warning C4996: 'strncpy': This function or variable may be unsafe. Consider using strncpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\string.h(191) : 参见“strncpy”的声明
+d:\quant_2019_cur\kline\klinetreeview.cpp(186): warning C4996: 'sscanf': This function or variable may be unsafe. Consider using sscanf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\stdio.h(311) : 参见“sscanf”的声明
+d:\quant_2019_cur\kline\klinetreeview.cpp(187): warning C4996: 'sprintf': This function or variable may be unsafe. Consider using sprintf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\stdio.h(357) : 参见“sprintf”的声明
+d:\quant_2019_cur\kline\klinetreeview.cpp(193): warning C4996: 'sprintf': This function or variable may be unsafe. Consider using sprintf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\stdio.h(357) : 参见“sprintf”的声明
+d:\quant_2019_cur\kline\klinetreeview.cpp(195): warning C4996: 'sprintf': This function or variable may be unsafe. Consider using sprintf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\stdio.h(357) : 参见“sprintf”的声明
+d:\quant_2019_cur\kline\klinetreeview.cpp(201): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\string.h(110) : 参见“strcpy”的声明
+d:\quant_2019_cur\kline\klinetreeview.cpp(458): warning C4996: 'getcwd': The POSIX name for this item is deprecated. Instead, use the ISO C++ conformant name: _getcwd. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\direct.h(130) : 参见“getcwd”的声明
+d:\quant_2019_cur\kline\klinetreeview.cpp(465): warning C4996: 'sprintf': This function or variable may be unsafe. Consider using sprintf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\stdio.h(357) : 参见“sprintf”的声明
+d:\quant_2019_cur\kline\klinetreeview.cpp(467): warning C4996: 'chdir': The POSIX name for this item is deprecated. Instead, use the ISO C++ conformant name: _chdir. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\direct.h(136) : 参见“chdir”的声明
+d:\quant_2019_cur\kline\klinetreeview.cpp(449): warning C4101: “pbuf”: 未引用的局部变量
+d:\quant_2019_cur\kline\klinetreeview.cpp(451): warning C4101: “num”: 未引用的局部变量
+  KlineThread.cpp
+  _WIN32_WINNT not defined. Defaulting to _WIN32_WINNT_MAXVER (see WinSDKVer.h)
+d:\quant_2019_cur\kline\klinerecord.h(16): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\string.h(110) : 参见“strcpy”的声明
+d:\quant_2019_cur\kline\klinerecord.h(17): warning C4101: “i”: 未引用的局部变量
+d:\quant_2019_cur\kline\klinerecord.h(29): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\string.h(110) : 参见“strcpy”的声明
+d:\quant_2019_cur\kline\klinerecord.h(30): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\string.h(110) : 参见“strcpy”的声明
+d:\quant_2019_cur\kline\klinerecord.h(32): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\string.h(110) : 参见“strcpy”的声明
+d:\quant_2019_cur\kline\klinerecord.h(38): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\string.h(110) : 参见“strcpy”的声明
+d:\quant_2019_cur\kline\klinerecord.h(39): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\string.h(110) : 参见“strcpy”的声明
+d:\quant_2019_cur\kline\klinerecord.h(45): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\string.h(110) : 参见“strcpy”的声明
+d:\quant_2019_cur\kline\klinethread.cpp(71): warning C4996: 'sscanf': This function or variable may be unsafe. Consider using sscanf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\stdio.h(311) : 参见“sscanf”的声明
+  KlineRecord.cpp
+  _WIN32_WINNT not defined. Defaulting to _WIN32_WINNT_MAXVER (see WinSDKVer.h)
+d:\quant_2019_cur\kline\klinerecord.h(16): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\string.h(110) : 参见“strcpy”的声明
+d:\quant_2019_cur\kline\klinerecord.h(17): warning C4101: “i”: 未引用的局部变量
+d:\quant_2019_cur\kline\klinerecord.h(29): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\string.h(110) : 参见“strcpy”的声明
+d:\quant_2019_cur\kline\klinerecord.h(30): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\string.h(110) : 参见“strcpy”的声明
+d:\quant_2019_cur\kline\klinerecord.h(32): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\string.h(110) : 参见“strcpy”的声明
+d:\quant_2019_cur\kline\klinerecord.h(38): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\string.h(110) : 参见“strcpy”的声明
+d:\quant_2019_cur\kline\klinerecord.h(39): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\string.h(110) : 参见“strcpy”的声明
+d:\quant_2019_cur\kline\klinerecord.h(45): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\string.h(110) : 参见“strcpy”的声明
+d:\quant_2019_cur\kline\klinerecord.cpp(20): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\string.h(110) : 参见“strcpy”的声明
+d:\quant_2019_cur\kline\klinerecord.cpp(21): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\string.h(110) : 参见“strcpy”的声明
+d:\quant_2019_cur\kline\klinerecord.cpp(25): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\string.h(110) : 参见“strcpy”的声明
+d:\quant_2019_cur\kline\klinerecord.cpp(31): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\string.h(110) : 参见“strcpy”的声明
+d:\quant_2019_cur\kline\klinerecord.cpp(32): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\string.h(110) : 参见“strcpy”的声明
+d:\quant_2019_cur\kline\klinerecord.cpp(41): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\string.h(110) : 参见“strcpy”的声明
+  KlineLoadAutoDialog.cpp
+  _WIN32_WINNT not defined. Defaulting to _WIN32_WINNT_MAXVER (see WinSDKVer.h)
+  KlineList.cpp
+  _WIN32_WINNT not defined. Defaulting to _WIN32_WINNT_MAXVER (see WinSDKVer.h)
+d:\quant_2019_cur\kline\klinerecord.h(16): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\string.h(110) : 参见“strcpy”的声明
+d:\quant_2019_cur\kline\klinerecord.h(17): warning C4101: “i”: 未引用的局部变量
+d:\quant_2019_cur\kline\klinerecord.h(29): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\string.h(110) : 参见“strcpy”的声明
+d:\quant_2019_cur\kline\klinerecord.h(30): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\string.h(110) : 参见“strcpy”的声明
+d:\quant_2019_cur\kline\klinerecord.h(32): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\string.h(110) : 参见“strcpy”的声明
+d:\quant_2019_cur\kline\klinerecord.h(38): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\string.h(110) : 参见“strcpy”的声明
+d:\quant_2019_cur\kline\klinerecord.h(39): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\string.h(110) : 参见“strcpy”的声明
+d:\quant_2019_cur\kline\klinerecord.h(45): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\string.h(110) : 参见“strcpy”的声明
+  KlineEditView.cpp
+  _WIN32_WINNT not defined. Defaulting to _WIN32_WINNT_MAXVER (see WinSDKVer.h)
+d:\quant_2019_cur\kline\klinerecord.h(16): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\string.h(110) : 参见“strcpy”的声明
+d:\quant_2019_cur\kline\klinerecord.h(17): warning C4101: “i”: 未引用的局部变量
+d:\quant_2019_cur\kline\klinerecord.h(29): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\string.h(110) : 参见“strcpy”的声明
+d:\quant_2019_cur\kline\klinerecord.h(30): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\string.h(110) : 参见“strcpy”的声明
+d:\quant_2019_cur\kline\klinerecord.h(32): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\string.h(110) : 参见“strcpy”的声明
+d:\quant_2019_cur\kline\klinerecord.h(38): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\string.h(110) : 参见“strcpy”的声明
+d:\quant_2019_cur\kline\klinerecord.h(39): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\string.h(110) : 参见“strcpy”的声明
+d:\quant_2019_cur\kline\klinerecord.h(45): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\string.h(110) : 参见“strcpy”的声明
+d:\quant_2019_cur\stkbacktest\pub.h(3): warning C4005: “GP_LONG”: 宏重定义
+          d:\quant_2019_cur\kline\klinerecord.h(9) : 参见“GP_LONG”的前一个定义
+  KlineEditRecord.cpp
+  _WIN32_WINNT not defined. Defaulting to _WIN32_WINNT_MAXVER (see WinSDKVer.h)
+d:\quant_2019_cur\kline\klinerecord.h(16): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\string.h(110) : 参见“strcpy”的声明
+d:\quant_2019_cur\kline\klinerecord.h(17): warning C4101: “i”: 未引用的局部变量
+d:\quant_2019_cur\kline\klinerecord.h(29): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\string.h(110) : 参见“strcpy”的声明
+d:\quant_2019_cur\kline\klinerecord.h(30): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\string.h(110) : 参见“strcpy”的声明
+d:\quant_2019_cur\kline\klinerecord.h(32): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\string.h(110) : 参见“strcpy”的声明
+d:\quant_2019_cur\kline\klinerecord.h(38): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\string.h(110) : 参见“strcpy”的声明
+d:\quant_2019_cur\kline\klinerecord.h(39): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\string.h(110) : 参见“strcpy”的声明
+d:\quant_2019_cur\kline\klinerecord.h(45): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\string.h(110) : 参见“strcpy”的声明
+d:\quant_2019_cur\stkbacktest\pub.h(3): warning C4005: “GP_LONG”: 宏重定义
+          d:\quant_2019_cur\kline\klinerecord.h(9) : 参见“GP_LONG”的前一个定义
+  KlineDownloadStatus.cpp
+  _WIN32_WINNT not defined. Defaulting to _WIN32_WINNT_MAXVER (see WinSDKVer.h)
+d:\quant_2019_cur\kline\klinerecord.h(16): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\string.h(110) : 参见“strcpy”的声明
+d:\quant_2019_cur\kline\klinerecord.h(17): warning C4101: “i”: 未引用的局部变量
+d:\quant_2019_cur\kline\klinerecord.h(29): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\string.h(110) : 参见“strcpy”的声明
+d:\quant_2019_cur\kline\klinerecord.h(30): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\string.h(110) : 参见“strcpy”的声明
+d:\quant_2019_cur\kline\klinerecord.h(32): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\string.h(110) : 参见“strcpy”的声明
+d:\quant_2019_cur\kline\klinerecord.h(38): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\string.h(110) : 参见“strcpy”的声明
+d:\quant_2019_cur\kline\klinerecord.h(39): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\string.h(110) : 参见“strcpy”的声明
+d:\quant_2019_cur\kline\klinerecord.h(45): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\string.h(110) : 参见“strcpy”的声明
+  KlineDoc.cpp
+  _WIN32_WINNT not defined. Defaulting to _WIN32_WINNT_MAXVER (see WinSDKVer.h)
+d:\quant_2019_cur\kline\klinerecord.h(9): warning C4005: “GP_LONG”: 宏重定义
+          d:\quant_2019_cur\stkbacktest\pub.h(3) : 参见“GP_LONG”的前一个定义
+d:\quant_2019_cur\kline\klinerecord.h(16): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\string.h(110) : 参见“strcpy”的声明
+d:\quant_2019_cur\kline\klinerecord.h(17): warning C4101: “i”: 未引用的局部变量
+d:\quant_2019_cur\kline\klinerecord.h(29): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\string.h(110) : 参见“strcpy”的声明
+d:\quant_2019_cur\kline\klinerecord.h(30): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\string.h(110) : 参见“strcpy”的声明
+d:\quant_2019_cur\kline\klinerecord.h(32): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\string.h(110) : 参见“strcpy”的声明
+d:\quant_2019_cur\kline\klinerecord.h(38): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\string.h(110) : 参见“strcpy”的声明
+d:\quant_2019_cur\kline\klinerecord.h(39): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\string.h(110) : 参见“strcpy”的声明
+d:\quant_2019_cur\kline\klinerecord.h(45): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\string.h(110) : 参见“strcpy”的声明
+  Change your target platform to Windows 7 or below if your application requires backward compatibility for the ADO interface.
+d:\quant_2019_cur\stkbacktest\stock_pub.h(1069): warning C4099: “CStock”: 类型名称以前使用“class”现在使用的是“struct”
+          d:\quant_2019_cur\kline\stock.h(38) : 参见“CStock”的声明
+d:\quant_2019_cur\kline\klinedoc.cpp(173): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\string.h(110) : 参见“strcpy”的声明
+d:\quant_2019_cur\kline\klinedoc.cpp(178): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\string.h(110) : 参见“strcpy”的声明
+d:\quant_2019_cur\kline\klinedoc.cpp(181): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\string.h(110) : 参见“strcpy”的声明
+d:\quant_2019_cur\kline\klinedoc.cpp(196): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\string.h(110) : 参见“strcpy”的声明
+d:\quant_2019_cur\kline\klinedoc.cpp(171): warning C4101: “buf”: 未引用的局部变量
+d:\quant_2019_cur\kline\klinedoc.cpp(618): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\string.h(110) : 参见“strcpy”的声明
+d:\quant_2019_cur\kline\klinedoc.cpp(621): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\string.h(110) : 参见“strcpy”的声明
+d:\quant_2019_cur\kline\klinedoc.cpp(624): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\string.h(110) : 参见“strcpy”的声明
+d:\quant_2019_cur\kline\klinedoc.cpp(743): warning C4996: 'fopen': This function or variable may be unsafe. Consider using fopen_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\stdio.h(218) : 参见“fopen”的声明
+d:\quant_2019_cur\kline\klinedoc.cpp(749): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\string.h(110) : 参见“strcpy”的声明
+d:\quant_2019_cur\kline\klinedoc.cpp(765): warning C4244: “=”: 从“double”转换到“float”，可能丢失数据
+d:\quant_2019_cur\kline\klinedoc.cpp(766): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\string.h(110) : 参见“strcpy”的声明
+d:\quant_2019_cur\kline\klinedoc.cpp(771): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\string.h(110) : 参见“strcpy”的声明
+d:\quant_2019_cur\kline\klinedoc.cpp(775): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\string.h(110) : 参见“strcpy”的声明
+d:\quant_2019_cur\kline\klinedoc.cpp(780): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\string.h(110) : 参见“strcpy”的声明
+d:\quant_2019_cur\kline\klinedoc.cpp(784): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\string.h(110) : 参见“strcpy”的声明
+d:\quant_2019_cur\kline\klinedoc.cpp(820): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\string.h(110) : 参见“strcpy”的声明
+d:\quant_2019_cur\kline\klinedoc.cpp(821): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\string.h(110) : 参见“strcpy”的声明
+d:\quant_2019_cur\kline\klinedoc.cpp(845): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\string.h(110) : 参见“strcpy”的声明
+d:\quant_2019_cur\kline\klinedoc.cpp(846): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\string.h(110) : 参见“strcpy”的声明
+d:\quant_2019_cur\kline\klinedoc.cpp(851): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\string.h(110) : 参见“strcpy”的声明
+d:\quant_2019_cur\kline\klinedoc.cpp(852): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\string.h(110) : 参见“strcpy”的声明
+d:\quant_2019_cur\kline\klinedoc.cpp(658): warning C4101: “nCurMaxDate”: 未引用的局部变量
+d:\quant_2019_cur\kline\klinedoc.cpp(656): warning C4101: “real_month”: 未引用的局部变量
+d:\quant_2019_cur\kline\klinedoc.cpp(653): warning C4101: “fp”: 未引用的局部变量
+d:\quant_2019_cur\kline\klinedoc.cpp(664): warning C4101: “code”: 未引用的局部变量
+d:\quant_2019_cur\kline\klinedoc.cpp(667): warning C4101: “nEndDay”: 未引用的局部变量
+d:\quant_2019_cur\kline\klinedoc.cpp(659): warning C4101: “tmp”: 未引用的局部变量
+d:\quant_2019_cur\kline\klinedoc.cpp(666): warning C4101: “nStartDay”: 未引用的局部变量
+d:\quant_2019_cur\kline\klinedoc.cpp(652): warning C4101: “filename”: 未引用的局部变量
+d:\quant_2019_cur\kline\klinedoc.cpp(656): warning C4101: “real_day”: 未引用的局部变量
+d:\quant_2019_cur\kline\klinedoc.cpp(656): warning C4101: “real_year”: 未引用的局部变量
+d:\quant_2019_cur\kline\klinedoc.cpp(1280): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\string.h(110) : 参见“strcpy”的声明
+d:\quant_2019_cur\kline\klinedoc.cpp(1281): warning C4996: 'sprintf': This function or variable may be unsafe. Consider using sprintf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\stdio.h(357) : 参见“sprintf”的声明
+d:\quant_2019_cur\kline\klinedoc.cpp(1285): warning C4996: 'sprintf': This function or variable may be unsafe. Consider using sprintf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\stdio.h(357) : 参见“sprintf”的声明
+d:\quant_2019_cur\kline\klinedoc.cpp(1296): warning C4800: “int”: 将值强制为布尔值“true”或“false”(性能警告)
+d:\quant_2019_cur\kline\klinedoc.cpp(1298): warning C4800: “int”: 将值强制为布尔值“true”或“false”(性能警告)
+d:\quant_2019_cur\kline\klinedoc.cpp(1300): warning C4800: “int”: 将值强制为布尔值“true”或“false”(性能警告)
+d:\quant_2019_cur\kline\klinedoc.cpp(1303): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\string.h(110) : 参见“strcpy”的声明
+d:\quant_2019_cur\kline\klinedoc.cpp(1338): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\string.h(110) : 参见“strcpy”的声明
+d:\quant_2019_cur\kline\klinedoc.cpp(1434): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\string.h(110) : 参见“strcpy”的声明
+d:\quant_2019_cur\kline\klinedoc.cpp(1435): warning C4996: 'sprintf': This function or variable may be unsafe. Consider using sprintf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\stdio.h(357) : 参见“sprintf”的声明
+d:\quant_2019_cur\kline\klinedoc.cpp(1439): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\string.h(110) : 参见“strcpy”的声明
+d:\quant_2019_cur\kline\klinedoc.cpp(1443): warning C4996: 'sprintf': This function or variable may be unsafe. Consider using sprintf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\stdio.h(357) : 参见“sprintf”的声明
+d:\quant_2019_cur\kline\klinedoc.cpp(1447): warning C4996: 'sprintf': This function or variable may be unsafe. Consider using sprintf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\stdio.h(357) : 参见“sprintf”的声明
+d:\quant_2019_cur\kline\klinedoc.cpp(1451): warning C4996: 'sprintf': This function or variable may be unsafe. Consider using sprintf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\stdio.h(357) : 参见“sprintf”的声明
+d:\quant_2019_cur\kline\klinedoc.cpp(1467): warning C4800: “int”: 将值强制为布尔值“true”或“false”(性能警告)
+d:\quant_2019_cur\kline\klinedoc.cpp(1523): warning C4996: 'fopen': This function or variable may be unsafe. Consider using fopen_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\stdio.h(218) : 参见“fopen”的声明
+d:\quant_2019_cur\kline\klinedoc.cpp(1529): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\string.h(110) : 参见“strcpy”的声明
+d:\quant_2019_cur\kline\klinedoc.cpp(1546): warning C4244: “=”: 从“double”转换到“float”，可能丢失数据
+d:\quant_2019_cur\kline\klinedoc.cpp(1547): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\string.h(110) : 参见“strcpy”的声明
+d:\quant_2019_cur\kline\klinedoc.cpp(1551): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\string.h(110) : 参见“strcpy”的声明
+d:\quant_2019_cur\kline\klinedoc.cpp(1555): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\string.h(110) : 参见“strcpy”的声明
+d:\quant_2019_cur\kline\klinedoc.cpp(1560): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\string.h(110) : 参见“strcpy”的声明
+d:\quant_2019_cur\kline\klinedoc.cpp(1564): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\string.h(110) : 参见“strcpy”的声明
+d:\quant_2019_cur\kline\klinedoc.cpp(1600): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\string.h(110) : 参见“strcpy”的声明
+d:\quant_2019_cur\kline\klinedoc.cpp(1601): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\string.h(110) : 参见“strcpy”的声明
+d:\quant_2019_cur\kline\klinedoc.cpp(1625): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\string.h(110) : 参见“strcpy”的声明
+d:\quant_2019_cur\kline\klinedoc.cpp(1626): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\string.h(110) : 参见“strcpy”的声明
+d:\quant_2019_cur\kline\klinedoc.cpp(1631): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\string.h(110) : 参见“strcpy”的声明
+d:\quant_2019_cur\kline\klinedoc.cpp(1632): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\string.h(110) : 参见“strcpy”的声明
+d:\quant_2019_cur\kline\klinedoc.cpp(1333): warning C4101: “nCurMaxDate”: 未引用的局部变量
+d:\quant_2019_cur\kline\klinedoc.cpp(1331): warning C4101: “real_month”: 未引用的局部变量
+d:\quant_2019_cur\kline\klinedoc.cpp(1328): warning C4101: “fp”: 未引用的局部变量
+d:\quant_2019_cur\kline\klinedoc.cpp(1341): warning C4101: “code”: 未引用的局部变量
+d:\quant_2019_cur\kline\klinedoc.cpp(1344): warning C4101: “nEndDay”: 未引用的局部变量
+d:\quant_2019_cur\kline\klinedoc.cpp(1334): warning C4101: “tmp”: 未引用的局部变量
+d:\quant_2019_cur\kline\klinedoc.cpp(1343): warning C4101: “nStartDay”: 未引用的局部变量
+d:\quant_2019_cur\kline\klinedoc.cpp(1327): warning C4101: “filename”: 未引用的局部变量
+d:\quant_2019_cur\kline\klinedoc.cpp(1331): warning C4101: “real_day”: 未引用的局部变量
+d:\quant_2019_cur\kline\klinedoc.cpp(1331): warning C4101: “real_year”: 未引用的局部变量
+d:\quant_2019_cur\kline\klinedoc.cpp(1748): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\string.h(110) : 参见“strcpy”的声明
+d:\quant_2019_cur\kline\klinedoc.cpp(1756): warning C4996: 'sprintf': This function or variable may be unsafe. Consider using sprintf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\stdio.h(357) : 参见“sprintf”的声明
+d:\quant_2019_cur\kline\klinedoc.cpp(1760): warning C4996: 'sprintf': This function or variable may be unsafe. Consider using sprintf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\stdio.h(357) : 参见“sprintf”的声明
+d:\quant_2019_cur\kline\klinedoc.cpp(1787): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\string.h(110) : 参见“strcpy”的声明
+d:\quant_2019_cur\kline\klinedoc.cpp(1789): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\string.h(110) : 参见“strcpy”的声明
+d:\quant_2019_cur\kline\klinedoc.cpp(1834): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\string.h(110) : 参见“strcpy”的声明
+d:\quant_2019_cur\kline\klinedoc.cpp(1850): warning C4101: “p”: 未引用的局部变量
+d:\quant_2019_cur\kline\klinedoc.cpp(1700): warning C4101: “nCurMaxDate”: 未引用的局部变量
+d:\quant_2019_cur\kline\klinedoc.cpp(1916): warning C4101: “use_rules”: 未引用的局部变量
+d:\quant_2019_cur\kline\klinedoc.cpp(1702): warning C4101: “i”: 未引用的局部变量
+d:\quant_2019_cur\kline\klinedoc.cpp(1851): warning C4101: “sAux”: 未引用的局部变量
+d:\quant_2019_cur\kline\klinedoc.cpp(1698): warning C4101: “real_month”: 未引用的局部变量
+d:\quant_2019_cur\kline\klinedoc.cpp(1695): warning C4101: “fp”: 未引用的局部变量
+d:\quant_2019_cur\kline\klinedoc.cpp(1706): warning C4101: “code”: 未引用的局部变量
+d:\quant_2019_cur\kline\klinedoc.cpp(1695): warning C4101: “fp1”: 未引用的局部变量
+d:\quant_2019_cur\kline\klinedoc.cpp(1917): warning C4101: “nGrowOrder”: 未引用的局部变量
+d:\quant_2019_cur\kline\klinedoc.cpp(1847): warning C4101: “sRules”: 未引用的局部变量
+d:\quant_2019_cur\kline\klinedoc.cpp(1709): warning C4101: “nEndDay”: 未引用的局部变量
+d:\quant_2019_cur\kline\klinedoc.cpp(1701): warning C4101: “tmp”: 未引用的局部变量
+d:\quant_2019_cur\kline\klinedoc.cpp(1847): warning C4101: “sBalance”: 未引用的局部变量
+d:\quant_2019_cur\kline\klinedoc.cpp(1699): warning C4101: “nDate”: 未引用的局部变量
+d:\quant_2019_cur\kline\klinedoc.cpp(1847): warning C4101: “sUseRules”: 未引用的局部变量
+d:\quant_2019_cur\kline\klinedoc.cpp(1915): warning C4101: “rules”: 未引用的局部变量
+d:\quant_2019_cur\kline\klinedoc.cpp(1708): warning C4101: “nStartDay”: 未引用的局部变量
+d:\quant_2019_cur\kline\klinedoc.cpp(1694): warning C4101: “filename”: 未引用的局部变量
+d:\quant_2019_cur\kline\klinedoc.cpp(1698): warning C4101: “real_day”: 未引用的局部变量
+d:\quant_2019_cur\kline\klinedoc.cpp(1698): warning C4101: “real_year”: 未引用的局部变量
+d:\quant_2019_cur\kline\klinedoc.cpp(2096): warning C4996: 'sprintf': This function or variable may be unsafe. Consider using sprintf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\stdio.h(357) : 参见“sprintf”的声明
+d:\quant_2019_cur\kline\klinedoc.cpp(2097): warning C4996: 'fopen': This function or variable may be unsafe. Consider using fopen_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\stdio.h(218) : 参见“fopen”的声明
+d:\quant_2019_cur\kline\klinedoc.cpp(2102): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\string.h(110) : 参见“strcpy”的声明
+d:\quant_2019_cur\kline\klinedoc.cpp(2105): warning C4996: 'sscanf': This function or variable may be unsafe. Consider using sscanf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\stdio.h(311) : 参见“sscanf”的声明
+d:\quant_2019_cur\kline\klinedoc.cpp(2106): warning C4244: “=”: 从“float”转换到“int”，可能丢失数据
+d:\quant_2019_cur\kline\klinedoc.cpp(2107): warning C4244: “=”: 从“float”转换到“int”，可能丢失数据
+d:\quant_2019_cur\kline\klinedoc.cpp(2109): warning C4244: “=”: 从“float”转换到“int”，可能丢失数据
+d:\quant_2019_cur\kline\klinedoc.cpp(2110): warning C4244: “=”: 从“float”转换到“int”，可能丢失数据
+d:\quant_2019_cur\kline\klinedoc.cpp(2113): warning C4244: “=”: 从“float”转换到“int”，可能丢失数据
+d:\quant_2019_cur\kline\klinedoc.cpp(2114): warning C4244: “=”: 从“float”转换到“int”，可能丢失数据
+d:\quant_2019_cur\kline\klinedoc.cpp(2173): warning C4996: 'fopen': This function or variable may be unsafe. Consider using fopen_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\stdio.h(218) : 参见“fopen”的声明
+d:\quant_2019_cur\kline\klinedoc.cpp(2179): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\string.h(110) : 参见“strcpy”的声明
+d:\quant_2019_cur\kline\klinedoc.cpp(2196): warning C4244: “=”: 从“double”转换到“float”，可能丢失数据
+d:\quant_2019_cur\kline\klinedoc.cpp(2197): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\string.h(110) : 参见“strcpy”的声明
+d:\quant_2019_cur\kline\klinedoc.cpp(2201): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\string.h(110) : 参见“strcpy”的声明
+d:\quant_2019_cur\kline\klinedoc.cpp(2205): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\string.h(110) : 参见“strcpy”的声明
+d:\quant_2019_cur\kline\klinedoc.cpp(2210): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\string.h(110) : 参见“strcpy”的声明
+d:\quant_2019_cur\kline\klinedoc.cpp(2214): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\string.h(110) : 参见“strcpy”的声明
+d:\quant_2019_cur\kline\klinedoc.cpp(2250): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\string.h(110) : 参见“strcpy”的声明
+d:\quant_2019_cur\kline\klinedoc.cpp(2251): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\string.h(110) : 参见“strcpy”的声明
+d:\quant_2019_cur\kline\klinedoc.cpp(2275): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\string.h(110) : 参见“strcpy”的声明
+d:\quant_2019_cur\kline\klinedoc.cpp(2276): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\string.h(110) : 参见“strcpy”的声明
+d:\quant_2019_cur\kline\klinedoc.cpp(2281): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\string.h(110) : 参见“strcpy”的声明
+d:\quant_2019_cur\kline\klinedoc.cpp(2282): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\string.h(110) : 参见“strcpy”的声明
+d:\quant_2019_cur\kline\klinedoc.cpp(2017): warning C4101: “nCurMaxDate”: 未引用的局部变量
+d:\quant_2019_cur\kline\klinedoc.cpp(2015): warning C4101: “real_month”: 未引用的局部变量
+d:\quant_2019_cur\kline\klinedoc.cpp(2023): warning C4101: “code”: 未引用的局部变量
+d:\quant_2019_cur\kline\klinedoc.cpp(2026): warning C4101: “nEndDay”: 未引用的局部变量
+d:\quant_2019_cur\kline\klinedoc.cpp(2018): warning C4101: “tmp”: 未引用的局部变量
+d:\quant_2019_cur\kline\klinedoc.cpp(2025): warning C4101: “nStartDay”: 未引用的局部变量
+d:\quant_2019_cur\kline\klinedoc.cpp(2011): warning C4101: “filename”: 未引用的局部变量
+d:\quant_2019_cur\kline\klinedoc.cpp(2015): warning C4101: “real_day”: 未引用的局部变量
+d:\quant_2019_cur\kline\klinedoc.cpp(2015): warning C4101: “real_year”: 未引用的局部变量
+d:\quant_2019_cur\kline\klinedoc.cpp(2647): warning C4101: “b5”: 未引用的局部变量
+d:\quant_2019_cur\kline\klinedoc.cpp(2647): warning C4101: “b8”: 未引用的局部变量
+d:\quant_2019_cur\kline\klinedoc.cpp(2646): warning C4101: “a16”: 未引用的局部变量
+d:\quant_2019_cur\kline\klinedoc.cpp(2646): warning C4101: “a12”: 未引用的局部变量
+d:\quant_2019_cur\kline\klinedoc.cpp(2646): warning C4101: “a14”: 未引用的局部变量
+d:\quant_2019_cur\kline\klinedoc.cpp(2646): warning C4101: “a1”: 未引用的局部变量
+d:\quant_2019_cur\kline\klinedoc.cpp(2643): warning C4101: “real_month”: 未引用的局部变量
+d:\quant_2019_cur\kline\klinedoc.cpp(2646): warning C4101: “a8”: 未引用的局部变量
+d:\quant_2019_cur\kline\klinedoc.cpp(2647): warning C4101: “b6”: 未引用的局部变量
+d:\quant_2019_cur\kline\klinedoc.cpp(2647): warning C4101: “b2”: 未引用的局部变量
+d:\quant_2019_cur\kline\klinedoc.cpp(2646): warning C4101: “a7”: 未引用的局部变量
+d:\quant_2019_cur\kline\klinedoc.cpp(2646): warning C4101: “a15”: 未引用的局部变量
+d:\quant_2019_cur\kline\klinedoc.cpp(2646): warning C4101: “a9”: 未引用的局部变量
+d:\quant_2019_cur\kline\klinedoc.cpp(2647): warning C4101: “b4”: 未引用的局部变量
+d:\quant_2019_cur\kline\klinedoc.cpp(2647): warning C4101: “b7”: 未引用的局部变量
+d:\quant_2019_cur\kline\klinedoc.cpp(2647): warning C4101: “b3”: 未引用的局部变量
+d:\quant_2019_cur\kline\klinedoc.cpp(2646): warning C4101: “a5”: 未引用的局部变量
+d:\quant_2019_cur\kline\klinedoc.cpp(2646): warning C4101: “a11”: 未引用的局部变量
+d:\quant_2019_cur\kline\klinedoc.cpp(2646): warning C4101: “a4”: 未引用的局部变量
+d:\quant_2019_cur\kline\klinedoc.cpp(2648): warning C4101: “year1”: 未引用的局部变量
+d:\quant_2019_cur\kline\klinedoc.cpp(2646): warning C4101: “a13”: 未引用的局部变量
+d:\quant_2019_cur\kline\klinedoc.cpp(2646): warning C4101: “a3”: 未引用的局部变量
+d:\quant_2019_cur\kline\klinedoc.cpp(2646): warning C4101: “a2”: 未引用的局部变量
+d:\quant_2019_cur\kline\klinedoc.cpp(2647): warning C4101: “b1”: 未引用的局部变量
+d:\quant_2019_cur\kline\klinedoc.cpp(2646): warning C4101: “a10”: 未引用的局部变量
+d:\quant_2019_cur\kline\klinedoc.cpp(2646): warning C4101: “a6”: 未引用的局部变量
+d:\quant_2019_cur\kline\klinedoc.cpp(2646): warning C4101: “a0”: 未引用的局部变量
+d:\quant_2019_cur\kline\klinedoc.cpp(2643): warning C4101: “real_day”: 未引用的局部变量
+d:\quant_2019_cur\kline\klinedoc.cpp(2643): warning C4101: “real_year”: 未引用的局部变量
+d:\quant_2019_cur\kline\klinedoc.cpp(2729): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\string.h(110) : 参见“strcpy”的声明
+d:\quant_2019_cur\kline\klinedoc.cpp(2732): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\string.h(110) : 参见“strcpy”的声明
+d:\quant_2019_cur\kline\klinedoc.cpp(2734): warning C4996: 'strncpy': This function or variable may be unsafe. Consider using strncpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\string.h(191) : 参见“strncpy”的声明
+d:\quant_2019_cur\kline\klinedoc.cpp(2797): warning C4996: 'sprintf': This function or variable may be unsafe. Consider using sprintf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\stdio.h(357) : 参见“sprintf”的声明
+d:\quant_2019_cur\kline\klinedoc.cpp(2798): warning C4996: 'fopen': This function or variable may be unsafe. Consider using fopen_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\stdio.h(218) : 参见“fopen”的声明
+d:\quant_2019_cur\kline\klinedoc.cpp(2803): warning C4996: 'sprintf': This function or variable may be unsafe. Consider using sprintf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\stdio.h(357) : 参见“sprintf”的声明
+d:\quant_2019_cur\kline\klinedoc.cpp(2804): warning C4996: 'fopen': This function or variable may be unsafe. Consider using fopen_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\stdio.h(218) : 参见“fopen”的声明
+d:\quant_2019_cur\kline\klinedoc.cpp(2832): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\string.h(110) : 参见“strcpy”的声明
+d:\quant_2019_cur\kline\klinedoc.cpp(2836): warning C4996: 'sscanf': This function or variable may be unsafe. Consider using sscanf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\stdio.h(311) : 参见“sscanf”的声明
+d:\quant_2019_cur\kline\klinedoc.cpp(2849): warning C4244: “=”: 从“float”转换到“int”，可能丢失数据
+d:\quant_2019_cur\kline\klinedoc.cpp(2850): warning C4244: “=”: 从“float”转换到“int”，可能丢失数据
+d:\quant_2019_cur\kline\klinedoc.cpp(2851): warning C4244: “=”: 从“float”转换到“int”，可能丢失数据
+d:\quant_2019_cur\kline\klinedoc.cpp(2853): warning C4244: “=”: 从“float”转换到“int”，可能丢失数据
+d:\quant_2019_cur\kline\klinedoc.cpp(2815): warning C4102: “Line_general”: 未引用的标签
+d:\quant_2019_cur\kline\klinedoc.cpp(2827): warning C4101: “p”: 未引用的局部变量
+d:\quant_2019_cur\kline\klinedoc.cpp(2785): warning C4101: “day”: 未引用的局部变量
+d:\quant_2019_cur\kline\klinedoc.cpp(2785): warning C4101: “real_month”: 未引用的局部变量
+d:\quant_2019_cur\kline\klinedoc.cpp(2785): warning C4101: “month”: 未引用的局部变量
+d:\quant_2019_cur\kline\klinedoc.cpp(2786): warning C4101: “nDate”: 未引用的局部变量
+d:\quant_2019_cur\kline\klinedoc.cpp(2810): warning C4101: “nClose”: 未引用的局部变量
+d:\quant_2019_cur\kline\klinedoc.cpp(2769): warning C4101: “OneStock1_index”: 未引用的局部变量
+d:\quant_2019_cur\kline\klinedoc.cpp(2809): warning C4101: “nRealDate”: 未引用的局部变量
+d:\quant_2019_cur\kline\klinedoc.cpp(2785): warning C4101: “year”: 未引用的局部变量
+d:\quant_2019_cur\kline\klinedoc.cpp(2785): warning C4101: “real_day”: 未引用的局部变量
+d:\quant_2019_cur\kline\klinedoc.cpp(2785): warning C4101: “real_year”: 未引用的局部变量
+d:\quant_2019_cur\kline\klinedoc.cpp(3019): warning C4996: 'sscanf': This function or variable may be unsafe. Consider using sscanf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\stdio.h(311) : 参见“sscanf”的声明
+d:\quant_2019_cur\kline\klinedoc.cpp(3020): warning C4996: 'strncpy': This function or variable may be unsafe. Consider using strncpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\string.h(191) : 参见“strncpy”的声明
+d:\quant_2019_cur\kline\klinedoc.cpp(3027): warning C4996: 'sprintf': This function or variable may be unsafe. Consider using sprintf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\stdio.h(357) : 参见“sprintf”的声明
+d:\quant_2019_cur\kline\klinedoc.cpp(2984): warning C4101: “p”: 未引用的局部变量
+d:\quant_2019_cur\kline\klinedoc.cpp(2985): warning C4101: “sBuf”: 未引用的局部变量
+d:\quant_2019_cur\kline\klinedoc.cpp(2982): warning C4101: “nAverDay3”: 未引用的局部变量
+d:\quant_2019_cur\kline\klinedoc.cpp(2986): warning C4101: “sTmp”: 未引用的局部变量
+d:\quant_2019_cur\kline\klinedoc.cpp(3048): warning C4996: '_splitpath': This function or variable may be unsafe. Consider using _splitpath_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\stdlib.h(824) : 参见“_splitpath”的声明
+d:\quant_2019_cur\kline\klinedoc.cpp(3071): warning C4996: 'getcwd': The POSIX name for this item is deprecated. Instead, use the ISO C++ conformant name: _getcwd. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\direct.h(130) : 参见“getcwd”的声明
+d:\quant_2019_cur\kline\klinedoc.cpp(3078): warning C4996: 'sprintf': This function or variable may be unsafe. Consider using sprintf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\stdio.h(357) : 参见“sprintf”的声明
+  KlineDateTimeCtrl.cpp
+  _WIN32_WINNT not defined. Defaulting to _WIN32_WINNT_MAXVER (see WinSDKVer.h)
+d:\quant_2019_cur\kline\klinerecord.h(16): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\string.h(110) : 参见“strcpy”的声明
+d:\quant_2019_cur\kline\klinerecord.h(17): warning C4101: “i”: 未引用的局部变量
+d:\quant_2019_cur\kline\klinerecord.h(29): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\string.h(110) : 参见“strcpy”的声明
+d:\quant_2019_cur\kline\klinerecord.h(30): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\string.h(110) : 参见“strcpy”的声明
+d:\quant_2019_cur\kline\klinerecord.h(32): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\string.h(110) : 参见“strcpy”的声明
+d:\quant_2019_cur\kline\klinerecord.h(38): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\string.h(110) : 参见“strcpy”的声明
+d:\quant_2019_cur\kline\klinerecord.h(39): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\string.h(110) : 参见“strcpy”的声明
+d:\quant_2019_cur\kline\klinerecord.h(45): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\string.h(110) : 参见“strcpy”的声明
+  KlineDate.cpp
+  _WIN32_WINNT not defined. Defaulting to _WIN32_WINNT_MAXVER (see WinSDKVer.h)
+  KlineData.cpp
+  _WIN32_WINNT not defined. Defaulting to _WIN32_WINNT_MAXVER (see WinSDKVer.h)
+d:\quant_2019_cur\kline\klinerecord.h(16): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\string.h(110) : 参见“strcpy”的声明
+d:\quant_2019_cur\kline\klinerecord.h(17): warning C4101: “i”: 未引用的局部变量
+d:\quant_2019_cur\kline\klinerecord.h(29): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\string.h(110) : 参见“strcpy”的声明
+d:\quant_2019_cur\kline\klinerecord.h(30): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\string.h(110) : 参见“strcpy”的声明
+d:\quant_2019_cur\kline\klinerecord.h(32): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\string.h(110) : 参见“strcpy”的声明
+d:\quant_2019_cur\kline\klinerecord.h(38): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\string.h(110) : 参见“strcpy”的声明
+d:\quant_2019_cur\kline\klinerecord.h(39): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\string.h(110) : 参见“strcpy”的声明
+d:\quant_2019_cur\kline\klinerecord.h(45): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\string.h(110) : 参见“strcpy”的声明
+  正在生成代码...
+d:\quant_2019_cur\kline\klinedoc.cpp(2847): warning C4700: 使用了未初始化的局部变量“i”
+  正在编译...
+  Kline.cpp
+  _WIN32_WINNT not defined. Defaulting to _WIN32_WINNT_MAXVER (see WinSDKVer.h)
+d:\quant_2019_cur\kline\klinerecord.h(16): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\string.h(110) : 参见“strcpy”的声明
+d:\quant_2019_cur\kline\klinerecord.h(17): warning C4101: “i”: 未引用的局部变量
+d:\quant_2019_cur\kline\klinerecord.h(29): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\string.h(110) : 参见“strcpy”的声明
+d:\quant_2019_cur\kline\klinerecord.h(30): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\string.h(110) : 参见“strcpy”的声明
+d:\quant_2019_cur\kline\klinerecord.h(32): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\string.h(110) : 参见“strcpy”的声明
+d:\quant_2019_cur\kline\klinerecord.h(38): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\string.h(110) : 参见“strcpy”的声明
+d:\quant_2019_cur\kline\klinerecord.h(39): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\string.h(110) : 参见“strcpy”的声明
+d:\quant_2019_cur\kline\klinerecord.h(45): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\string.h(110) : 参见“strcpy”的声明
+d:\quant_2019_cur\stkbacktest\pub.h(3): warning C4005: “GP_LONG”: 宏重定义
+          d:\quant_2019_cur\kline\klinerecord.h(9) : 参见“GP_LONG”的前一个定义
+d:\quant_2019_cur\kline\kline.cpp(67): warning C4996: 'CWinApp::Enable3dControls': CWinApp::Enable3dControls is no longer needed. You should remove this call.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\atlmfc\include\afxwin.h(5361) : 参见“CWinApp::Enable3dControls”的声明
+  Control1View.cpp
+  _WIN32_WINNT not defined. Defaulting to _WIN32_WINNT_MAXVER (see WinSDKVer.h)
+d:\quant_2019_cur\kline\klinerecord.h(16): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\string.h(110) : 参见“strcpy”的声明
+d:\quant_2019_cur\kline\klinerecord.h(17): warning C4101: “i”: 未引用的局部变量
+d:\quant_2019_cur\kline\klinerecord.h(29): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\string.h(110) : 参见“strcpy”的声明
+d:\quant_2019_cur\kline\klinerecord.h(30): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\string.h(110) : 参见“strcpy”的声明
+d:\quant_2019_cur\kline\klinerecord.h(32): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\string.h(110) : 参见“strcpy”的声明
+d:\quant_2019_cur\kline\klinerecord.h(38): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\string.h(110) : 参见“strcpy”的声明
+d:\quant_2019_cur\kline\klinerecord.h(39): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\string.h(110) : 参见“strcpy”的声明
+d:\quant_2019_cur\kline\klinerecord.h(45): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\string.h(110) : 参见“strcpy”的声明
+d:\quant_2019_cur\stkbacktest\pub.h(3): warning C4005: “GP_LONG”: 宏重定义
+          d:\quant_2019_cur\kline\klinerecord.h(9) : 参见“GP_LONG”的前一个定义
+d:\quant_2019_cur\kline\control1view.cpp(101): warning C4996: 'sprintf': This function or variable may be unsafe. Consider using sprintf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\stdio.h(357) : 参见“sprintf”的声明
+d:\quant_2019_cur\kline\control1view.cpp(108): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\string.h(110) : 参见“strcpy”的声明
+d:\quant_2019_cur\kline\control1view.cpp(118): warning C4101: “num”: 未引用的局部变量
+d:\quant_2019_cur\kline\control1view.cpp(119): warning C4101: “nCurGrade”: 未引用的局部变量
+d:\quant_2019_cur\kline\control1view.cpp(184): warning C4996: 'sprintf': This function or variable may be unsafe. Consider using sprintf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\stdio.h(357) : 参见“sprintf”的声明
+d:\quant_2019_cur\kline\control1view.cpp(185): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\string.h(110) : 参见“strcpy”的声明
+d:\quant_2019_cur\kline\control1view.cpp(196): warning C4996: 'sprintf': This function or variable may be unsafe. Consider using sprintf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\stdio.h(357) : 参见“sprintf”的声明
+d:\quant_2019_cur\kline\control1view.cpp(197): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+          d:\program files (x86)\microsoft visual studio 11.0\vc\include\string.h(110) : 参见“strcpy”的声明
+  正在生成代码...
+LINK : fatal error LNK1104: 无法打开文件“..\bin\Kline.exe”

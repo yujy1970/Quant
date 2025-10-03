@@ -1,0 +1,122 @@
+策略为王源代码下载地址及数据接收远门解读  此博文包含图片	(2014-07-13 06:43:14)转载▼
+标签： 股票	分类： 策略为王源代码解读
+策略为王源代码解读
+作者：qieqie QQ:31801576
+策略为王是一款开源的股票接收分析操作软件，最近在阅读策略为王的源代码，本着共享的精神，把自己阅读的过程写出来，与大家一起探讨。
+废话不多说，直接步入主题。
+ 
+准备：
+首先，你可以用SVN上http://tradingstrategyking.googlecode.com/svn/trunk把源代码下载下来；
+然后，因为下载的代码是基于VS2005和VS2008版本的，你可以根据你机器上的VS版本，打开/Workspace下的工程文件，进行编译，如果你机器上安装的是VS2010版本，则可能出现结构DLLVERSIONINFO重复定义的情况，你可以注掉ModuleVer.h下面该结构的定义，就可以正常编译链接了。
+最后，在/Bin目录下，双击打开StkUI.exe，就可以看到软件的界面了。
+为什么要做以上准备工作，是因为我之后的代码讲解会根据界面上的某些操作来进行，这样更直观更好理解一点。
+ 
+代码：
+好了，开始进入代码。
+我们知道，股票数据的接收，是摆在股票软件面前的首要并且根本的问题，没有数据，软件便成为无源之水无本之木，任何其它事情都免谈，所以，我这里从股票数据的接收开始讲解。
+ 
+/StkUI 目录下定义的是界面相关的内容。
+打开StkUI.rc，找到” IDR_MAINFRAME MENU”,你会发现定义了一系列菜单名和菜单项的对应关系，这个就是当你打开主程序StkUI.exe时的每一项菜单列表。
+举个例子：
+IDR_MAINFRAME MENU
+BEGIN
+    POPUP "系统(&S)"
+    BEGIN
+        MENUITEM "连接Internet服务器(&N)...",        ID_SYS_CONNECTSERVER
+        ……
+        ……
+    END
+END
+这就是定义了股票软件的“系统”->” 连接Internet服务器”菜单，如图1所示：
+其菜单项为ID_SYS_CONNECTSERVER，然后在MainFrm.cpp下定义了点击该菜单之后所触发的操作：
+ON_COMMAND(ID_SYS_CONNECTSERVER, OnSysConnectserver)
+ON_COMMAND函数的作用是MFC中将消息处理函数添加到消息路由表中。所以OnSysConnectserver就是当你在软件界面上点击"连接Internet服务器”所引发的动作。
+在详细查看OnSysConnectserver做了什么之前，我们先来看一下CMainFrame这个类。
+这个类主要是定义了一些控件元素，比如里面有一个CSearchBox搜索控件，它集成自CComboBox；还有一个CTSKStatusBar,其它就是一些事件的响应函数，在此不再赘述。
+让我们回到OnSysConnectserver，看看它到底都做了些什么。其中第一项工作就是调用了函数LoadProgram，调用完之后打开“选择行情服务器”对话框，如图2所示：
+策略为王源代码下载地址及数据接收远门解读
+图2 “选择行情服务器”对话框
+ 
+LoadProgram实现了视图的显示功能。至于里面具体加载哪些内容进行显示，我们这里先放一放。只需记下来，该函数进行了以下重点操作。后面我们会回头来看这些内容。
+        AfxGetStockContainer().Load( &AfxGetDB(), NULL, NULL );
+        AfxGetDomainContainer().Load( AfxGetProfile().GetDomainFile() );
+        AfxGetGroupContainer().Load( AfxGetProfile().GetGroupFile() );
+if( 0 == pApp->OpenLastOpenedStrategy( ) )
+                        pApp->OpenDefaultStrategy( );
+AfxGetProfile().SetCurrentStock( STKLIB_CODE_SZZS, FALSE );
+在LoadProgram的最后，启动了线程LoadKDataCacheMain，在这里我们也记下来，回头重点分析。
+让我们先关注这个“选择行情服务器”的对话框，该对话框定义在类CStartupDlg中，在该类中，主要包含了各个控件的定义和点击各控件之后产生的操作。某个控件的点击动作触发哪个操作其实还是比较直观的，比如OnAdd()对应“添加”， OnModify()对应“修改”等等以此类推。如果从直观上没那么好看，可以这样来查找对应关系，比如你在DoDataExchange中找到了这样2条：
+DDX_Control(pDX, IDC_ADD, m_btnAdd);
+ON_BN_CLICKED(IDC_ADD, OnAdd)
+就表示这个CButton        m_btnAdd 对应的控件ID为IDC_ADD，然后你再在StkNet.rc中搜索IDC_ADD得到
+PUSHBUTTON      "添加",IDC_ADD,122,51,30,14,BS_FLAT
+这就表明在界面上名字为”添加”的按钮所对应的点击操作为OnAdd()
+好了，现在回到CStartupDlg，其它的事件我们就不关注了，无非就是修改添加服务器，用户名密码修改等等操作，我们只关注”连接”按钮，看看点击它后都做了什么工作。
+根据前面的方法，我们在“连接”按钮按下后触发的是OnOK()操作，继续跟进到OnOK()，发现它主要做的工作是，尝试连接所选择的当前服务器，看看连接是不是成功。首先启动线程RefreshServers，用于从主服务器主服务器下载一些财经或者K线等的数据。启动完线程后，通过AfxGetStkReceiver().NetEngineBeginWorking尝试与服务器进行连接。（私以为这种方式有问题，为何不是先尝试建立于服务器的连接，再启动线程下载数据？如果本来就连不上服务器呢？欢迎讨论。）通过继续跟进发现，NetEngineBeginWorking的调用链如下：NetEngineBeginWorking->gNetTSDLL.Stock_Init_Nodialog->m_pfnStock_Init_Nodialog->CTWSocket:: BeginWorking()(带参数)，最终会在CTWSocket:: BeginWorking()尝试与服务器进行连接，连接成功则返回，连接不成功，则返回失败信息。至于为何最终的调用点是在CTWSocket:: BeginWorking()？我会在下文谈到类CNetSTKDRV(也即gNetTSDLL对应的类)时重点探讨。
+在讨论类CNetSTKDRV时，我们先来看看后面将要讨论的几个重要类之间的关系，下面列出了这几个类的关系图，如图3所示：
+策略为王源代码下载地址及数据接收远门解读
+图3 重要类之间关系
+CSTKDRV 定义目前通用的通视接口，通过加载银江，舒畅等数据引擎，获取得到数据的能力；
+CNetSTKDRV 继承自CSTKDRV，除了拥有CSTKDRV的能力外，还额外拥有通过RequestStockData获取某个(些)股票K线数据的能力，该能力依赖于CTWSocket,由后者通过封装成NetTS.dll来提供。
+CSTKDRVContainer集合了多个数据引擎，每个引擎都提供相同的接口，CSTKDRVContainer通过引用其中的某一个有效的接口给用户返回数据。
+CStkReceiver 如果是全推数据利用CSTKDRVContainer接收数据并且在窗口显示，
+如果是主动获取，则需利用CNetSTKDRV,
+依赖于CSTKContainer和CNetSTKDRV
+ 
+CNetSTKDRV继承自CSTKDRV的部分等到讲解CSTKDRV的再分析，这里我们把焦点集中在CNetSTKDRV依赖于STWSoket部分。CNetSTKDRV通过LoadDriver获取了NetTS.dll的以下3个接口，
+IsEngineWorking()
+SetAutoReport()
+RequestStockData()
+前面两个一看就一目了然是做什么的，现在主要分析RequestStockData()
+由前面分析可以看到，CNetSTKDRV中的RequestStockData()最终调用的是CTWSocket::RequestStockData(),现在我们来看看这个函数。
+        switch (nDataType)
+        {
+        case RCV_REPORT:
+                if (OnNewCommand(nDataType, pStocks, 0))
+                        nRet = RequestReport(pStocks, nSize);
+                break;
+……
+其中OnNewCommand把请求消息放到队列里面，等到收到回应后再从队列里面去除，然后通过RequestReport，构造消息请求消息，通过CSocket类发送出去。
+我们来看一看发送的消息的结构，发送的消息结构如下所示：
+typedef struct _tw_header_t
+{
+        DWORD m_magic;                                // 0xFDFDFDFD
+        char m_length[TW_LENGTH_LEN];        // length
+        char m_end;                                        // always 0
+} TW_HEADER;
+typedef struct _tw_ask_t
+{
+        TW_HEADER        m_header;                        // tw header
+        BYTE        m_tag1;                                // second data type
+        BYTE        m_tag2;                                // data type
+        BYTE        m_serial;                                // request serial, max 0x7F
+        BYTE        m_reserved;                        // always 0x00
+        SHORT        m_size;                                // request data's size
+        TW_STOCK        m_stocks[32];                // max 32 stocks
+} TW_ASK;
+个人认为，这应该是各个公司的一个标准的接口，具体接口为何是这个样子，需要问一下版主晓寒同学。
+既然请求消息是从CSocket发送出去的，那么CSocket类的初始化是在哪里完成的呢，Socket初始化所需要的服务器地址，端口，用户名，密码都是从哪里获取的呢？CTWSocket又是在什么情况下在何时向外请求数据的呢？
+好，我们现在回到前面提到的NetEngineBeginWorking，看它的调用链会调到Stock_Init_Nodialog，在这个函数里面，首先通过CTWSocket::GetInstance()获取一个CTWSocket实例，而我们看到，在CTWSocket的构造函数里面，会启动一个线程TWAutoReportThreadMain，这个线程主要做的工作就是调用RequestStockData定时向服务器查询所需要的数据。然后继续往下，会发现在NetEngineBeginWorking中会调用CTWSocket::GetInstance().BeginWorking()（带参数版本），在这个函数里，我们发现，它会初始化一些目的地址，端口，用户名，密码等信息，存储到CTWSocket类的对象中，然后通过CProxySocket::ConnectThroughProxy（注意类CProxySocket是类CTWSocket的父类）建立socket通信，并且通过CTWSocket::Login()建立于对端服务器的连接。
+至此，“选择行情服务器”这一菜单选项所引发的动作解读完成。
+接下来，我们会继续解读点击“系统”->“启动通视系统”这一菜单选项后会触发的一系列动作。
+根据前文的经验，我们可以找到在点击“启动通视系统”所引发的事件，进而查找到后面一系列的调用关系。这里我不再列出所有的过程，只把调用链罗列出来。ID_SYS_STARTTONGSHI->OnSysStarttongshi->EngineBeginWorking->send_WM_APP_STKRECEIVER_INIT(发送消息)->OnStkReceiverInit
+这些调用链涉及到2个重要的类，即类CStkReceiver和类CSTKDRVContainer。
+CStkReceiver类很简单，它定义了两个窗口，接收窗口和预警窗口。它主要是起到主程序窗口(MainFram.cpp)与CSTKDRVContainer之间桥梁的作用。点击“选择行情服务器”的时候，MainFram.cpp会调用CStkReceiver（通过CStkReceiver::EngineBeginWorking）给自己发送一个WM_APP_STKRECEIVER_INIT消息，CStkReceiver收到消息后，调用CStkReceiver::OnStkReceiverInit进行处理，在OnStkReceiverInit中，CStkReceiver初始化了一个全局的CSTKDRVContainer实例gSTOCKDLL，后面通过数据引擎（行情服务器）接收的数据都由该请全局实例来完成。
+我们再来看看CSTKDRVContainer与CSTKDRV之间的联系。CSTKDRV通过CSTKDRV::LoadDriver()加载了本机器中安装的(或者通过dll提供的)数据引擎(例如银江，数畅，网际风)等的接口，我们看到这些接口基本都是业内比较标准的接口：
+        int Stock_Init(HWND hWnd,UINT uMsg, int nWorkMode);
+        int Stock_Quit(HWND hWnd);
+        int GetTotalNumber();
+        int GetStockByNoEx(int nNo, RCV_REPORT_STRUCTEx* pBuf);
+        int GetStockByCodeEx(char* pszStockCode, int nMarket, RCV_REPORT_STRUCTEx* pBuf);
+        int SetupReceiver(BOOL bShowWindow);
+        DWORD GetStockDrvInfo(int nInfo, void* pBuf);
+ 
+而之前我们提到过CSTKDRVContainer和CSTKDRV是聚合的关系，CSTKDRVContainer（通过OnStkReceiverInit）查找配置文件或者注册表，首先得到本机中所有数据引擎驱动，把数据引擎的句柄存储在成员数组m_aDriver中，然后通过调用每个数据引擎(直到调用成功后返回)的接口，来对外提供与CSTKDRV中提供的接口所一致的接口。这句话比较绕，简单来讲就是CSTKDRVContainer调用CSTKDRV的接口，而CSTKDRV调用数据引擎提供的接口(比如安装银江后会出现的Stock.dll)。
+那么好了，在CStkReceiver:: OnStkReceiverInit()中我们看到，首先通过弹出对话框选择你指定的数据引擎：
+dlg.GetSelectedDriver(astrProvider, astrDriver);
+如果未选择或者弹出的选择项未空，则在本机中查找所有的数据引擎(包括注册表中)，存储在astrDriver中，然后通过gSTOCKDLL.LoadDriver(astrDriver)把数据引擎的句柄的存储在CSTKDRVContainer成员数组m_aDriver中，然后通过gSTOCKDLL.Stock_Init()初始化每个引擎(是否有必要初始化每个引擎，疑问？)。
+在这里需要指出的是，像银江等数据引擎是全推数据，并没有明显提供主动获取数据的接口，所以在CStkReceiver中引用的CSTKDRVContainer只用于全推数据的接收,而如果要主动获取数据，则是由前文提到的CNetSTKDRV(CStkReceiver中同样引用了CNetSTKDRV变量gNetTSDLL)来实现。
+既然CSTKDRVContainer只能提供全推的接口，那么在初始化完成后就可以被动等待接收数据了，接收数据是在CStkReceiver::OnStkReceiverTsdata()里完成的。下面我们主要看一看这个函数。
+接收的数据具有固定的结构，这些都是符合通视规范的，这些结构的定义在StockDRV.h中，接收到的消息都会有固定的头部RCV_EKE_HEADEx，除掉头部就是消息体了。
+然后每次收到消息后，根据具体的类型，进行不同的解码。把解码完的数据进行本地存储，并且刷新相关的窗口。
+这里涉及到一个新的类本地存储类CStDatabase。对于它的研究，后面有机会再给出。

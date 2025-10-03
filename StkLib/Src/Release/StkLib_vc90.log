@@ -1,0 +1,57 @@
+﻿D:\Program Files (x86)\Microsoft Visual Studio\2019\Community\MSBuild\Microsoft\VC\v160\Microsoft.CppBuild.targets(438,5): warning MSB8004: Output Directory does not end with a trailing slash.  This build instance will add the slash as it is required to allow proper evaluation of the Output Directory.
+  AfxCore.cpp
+  Alarm.cpp
+  BaseData.cpp
+  Boyermor.cpp
+  CommFuns.cpp
+  Container.cpp
+  Database.cpp
+  DayTrader.cpp
+  DRData.cpp
+  Express.cpp
+  IMCode.cpp
+  KData.cpp
+  MathParser.cpp
+  Minute.cpp
+  Outline.cpp
+  Packets.cpp
+D:\Quant_2019_Cur\StkLib\Src\Container.cpp(78,17): warning C4477:  “sprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 1 拥有了类型“DWORD”
+  Profile.cpp
+  QianLong.cpp
+  Report.cpp
+  SelfDB.cpp
+  正在生成代码...
+  正在编译...
+  ShengLong.cpp
+  SpArchive.cpp
+  SpAssert.cpp
+  SpColl.cpp
+  SpDebug.cpp
+  SpFile.cpp
+  SpMemory.cpp
+  SpObject.cpp
+  SpString.cpp
+  SpTime.cpp
+  SpValid.cpp
+  StdAfx.cpp
+  StkLib.cpp
+  Stock.cpp
+  Strategy.cpp
+  Strings.cpp
+  StStore.cpp
+  TechCLK.cpp
+  TechEnergy.cpp
+  TechKLine.cpp
+  正在生成代码...
+  正在编译...
+  Technique.cpp
+  TechOther.cpp
+  TechSwing.cpp
+  TechTrend.cpp
+  TechUser.cpp
+  正在生成代码...
+D:\Quant_2019_Cur\StkLib\Src\Packets.cpp(286,13): warning C4553:  “==”: 未使用表达式结果；是否打算使用“=”?
+D:\Program Files (x86)\Microsoft Visual Studio\2019\Community\MSBuild\Microsoft\VC\v160\Microsoft.CppBuild.targets(1264,5): warning MSB8012: TargetPath(D:\Quant_2019_Cur\StkLib\Src\..\..\Bin\StkLib.dll) does not match the Linker's OutputFile property value (D:\Quant_2019_Cur\Bin\StkLib30.dll). This may cause your project to build incorrectly. To correct this, please make sure that $(OutDir), $(TargetName) and $(TargetExt) property values match the value specified in %(Link.OutputFile).
+D:\Program Files (x86)\Microsoft Visual Studio\2019\Community\MSBuild\Microsoft\VC\v160\Microsoft.CppBuild.targets(1266,5): warning MSB8012: TargetName(StkLib) does not match the Linker's OutputFile property value (StkLib30). This may cause your project to build incorrectly. To correct this, please make sure that $(OutDir), $(TargetName) and $(TargetExt) property values match the value specified in %(Link.OutputFile).
+    正在创建库 ..\..\Lib\StkLib30.lib 和对象 ..\..\Lib\StkLib30.exp
+  StkLib_vc90.vcxproj -> D:\Quant_2019_Cur\StkLib\Src\..\..\Bin\StkLib.dll
